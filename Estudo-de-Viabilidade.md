@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Estudo de Viabilidade</h1>
 <p>Sistema mobile de análise financeira desenvolvido em <strong>Flutter (Dart)</strong> com banco de dados <strong>MySQL</strong>.</p>
 <hr>
-<h2>🔧 Viabilidade Operacional</h2>
+<h2>Viabilidade Operacional</h2>
 <ul>
 <li><strong>Conhecimento prévio da equipe:</strong> SQL e modelagem de bancos de dados relacionais (estruturação, normalização e manutenção de tabelas).</li>
 <li><strong>Conhecimento a ser adquirido:</strong> Flutter/Dart — interfaces responsivas, gerenciamento de estado, integração com APIs e conexão com banco remoto na nuvem.</li>
@@ -11,7 +11,7 @@
 <li><strong>Conclusão:</strong> projeto operacionalmente viável — a equipe já possui base técnica sólida e capacidade de adquirir os conhecimentos complementares durante o desenvolvimento.</li>
 </ul>
 <hr>
-<h2>⚙️ Viabilidade Técnica</h2>
+<h2>Viabilidade Técnica</h2>
 <ul>
 <li><strong>Linguagem/Framework:</strong> Flutter — permite apps multiplataforma com alto desempenho.</li>
 <li><strong>Banco de dados:</strong> MySQL — armazenamento seguro e estruturado das informações financeiras.</li>
