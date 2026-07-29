@@ -47,17 +47,15 @@ Concorrentes diretos são aplicativos que oferecem **o mesmo tipo de produto** q
 
 - **Integração entre finanças pessoais e pequenos negócios**: enquanto Organizze, Mobills, PocketGuard, Honeydue e Monarch Money segregam o uso pessoal do empresarial, o C.O.G.I.T.O. propõe uma interface unificada para esses dois mundos;
 - **Inteligência Artificial integrada nativamente**: classificação automática de despesas, geração de relatórios e recomendações personalizadas dentro do próprio sistema, sem depender de ferramentas externas;
-- **Múltiplos canais de entrada de dados**: suporte a OCR, áudio e WhatsApp para reduzir o trabalho manual de lançamento de gastos, algo não oferecido pela maioria dos concorrentes citados;
 - **Foco na "finança da casa"**: linguagem simples, sem termos técnicos, com destaque para despesas domésticas (aluguel, mercado, escola, contas fixas), diferente da abordagem mais individual/genérica de apps como Mobills e PocketGuard;
 - **Posicionamento forte em privacidade e segurança**: aplicação de princípios de LGPD, criptografia (AES-256, TLS 1.3) e consentimento granular já na concepção do produto.
 
 ### 1.5 Pontos fracos do C.O.G.I.T.O. em relação aos concorrentes diretos
 
 - **Marca nova e sem base de usuários consolidada**: concorrentes como o Mobills já somam milhões de usuários e um histórico de avaliações nas lojas de aplicativos, enquanto o C.O.G.I.T.O. ainda não possui esse reconhecimento de mercado;
-- **Menor variedade de integrações bancárias validadas**: apps como Organizze e Mobills já possuem conexões consolidadas com diversas instituições financeiras, enquanto o C.O.G.I.T.O. está em fase de validação dessas integrações via Open Finance;
 - **Ausência de recursos financeiros avançados já maduros em outros produtos**: por exemplo, o Monarch Money oferece acompanhamento de score de crédito e planejamento com consultores financeiros, funcionalidades ainda não presentes no C.O.G.I.T.O.;
 - **Curva de aprendizado inicial dos recursos de IA**: por ser um diferencial ainda pouco comum no segmento, pode exigir adaptação do usuário até que o valor da automação seja percebido;
-- **Falta de histórico de confiabilidade e reputação**: diferente dos concorrentes já estabelecidos, o C.O.G.I.T.O. ainda precisa construir credibilidade junto ao público quanto à segurança dos dados financeiros.
+
 
 ### 1.6 Possível posicionamento
 
