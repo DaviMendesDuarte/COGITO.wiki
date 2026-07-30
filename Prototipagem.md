@@ -199,3 +199,11 @@ Dona Neusa tem 61 anos, é aposentada e recebe um benefício mensal de R$ 1.900.
 * Dificuldades: orçamento extremamente apertado, pouca familiaridade com tecnologia e ferramentas digitais, controle financeiro feito de forma básica ("de cabeça");
 * Conhecimentos tecnológicos: baixa educação digital, pouca exposição a métodos modernos de organização financeira;
 * Necessidades: app extremamente simples, com interface clara e letras grandes, registro fácil de gastos, resumo mensal automático, alertas de contas a pagar e lembretes.
+
+## Fluxo de Interação de Dados
+
+## Heurísticas de Nielsen
+
+## Protótipo
+
+## UI / UX
