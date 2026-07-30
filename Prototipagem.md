@@ -1,8 +1,10 @@
 # Prototipagem
 
+
 ##  Requisitos Funcionais
 
 Esta seção lista tudo o que o sistema deverá fazer, com uma descrição clara de cada requisito. O sistema é uma plataforma de controle financeiro pessoal.
+
 
  01 – Cadastro 
 
