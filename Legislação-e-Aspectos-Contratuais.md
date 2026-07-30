@@ -76,3 +76,36 @@
 | **ABNT NBR 17060** — Acessibilidade em Aplicações Móveis | Diretrizes de acessibilidade para apps. | Ajuste de fonte, compatibilidade com recursos de acessibilidade do Android/iOS, alto contraste e interface organizada. |
 | **ABNT NBR ISO/IEC 12207** — Processos do Ciclo de Vida de Software | Boas práticas de desenvolvimento. | Levantamento de requisitos, análise, desenvolvimento, testes, implantação e manutenção. |
 | **ABNT NBR ISO/IEC 27001** | Versão brasileira da norma de segurança da informação. | Proteção de dados financeiros, autenticação segura, criptografia, backups e controle de acesso. |
+
+
+# Contratos e Documentos Jurídicos
+
+Para garantir o funcionamento adequado do sistema C.O.G.I.T.O. e assegurar os direitos e deveres das partes envolvidas, torna-se necessária a elaboração de documentos jurídicos que regulamentem a utilização da plataforma, a proteção das informações e a relação entre usuários, fornecedores e desenvolvedores. Esses documentos contribuem para aumentar a segurança jurídica do projeto, promover transparência e assegurar conformidade com a Lei Geral de Proteção de Dados (LGPD). Os principais documentos previstos para o sistema são apresentados a seguir.
+
+## Contrato de Prestação de Serviços
+
+O **Contrato de Prestação de Serviços** tem como finalidade formalizar a relação entre a empresa responsável pelo C.O.G.I.T.O. e seus usuários. Nesse documento são definidos os serviços oferecidos pela plataforma, os direitos e deveres das partes, as condições de utilização, responsabilidades, prazos e demais regras relacionadas à disponibilização do sistema, além dos compromissos da empresa quanto à manutenção, disponibilidade e segurança da plataforma e das responsabilidades do usuário quanto ao uso adequado da aplicação.
+
+## Termo de Uso
+
+O **Termo de Uso** estabelece as regras para utilização do sistema, apresentando ao usuário as condições necessárias para acessar e utilizar as funcionalidades do C.O.G.I.T.O. Define os direitos, deveres e responsabilidades tanto da empresa quanto do usuário, esclarece as limitações do sistema e informa que a plataforma possui finalidade exclusivamente de gerenciamento financeiro, não realizando movimentações bancárias ou operações financeiras em nome do usuário.
+
+## Política de Privacidade
+
+A **Política de Privacidade** tem como objetivo informar, de forma clara e transparente, quais dados pessoais e financeiros são coletados pelo sistema, como essas informações são utilizadas, armazenadas e protegidas. Apresenta também os direitos dos usuários previstos pela LGPD, como a possibilidade de solicitar acesso, correção, exportação ou exclusão de seus dados pessoais, além de esclarecer que nenhuma informação será compartilhada com terceiros sem autorização ou obrigação legal.
+
+## Contrato Cliente–Fornecedor
+
+O **Contrato Cliente–Fornecedor** regulamenta a relação entre a empresa responsável pelo C.O.G.I.T.O. e os fornecedores responsáveis pela infraestrutura tecnológica utilizada pelo sistema, como serviços de hospedagem em nuvem, banco de dados, APIs bancárias e demais recursos necessários ao funcionamento da plataforma. Estabelece responsabilidades técnicas, níveis mínimos de disponibilidade dos serviços, requisitos de segurança e obrigações contratuais entre as partes.
+
+## Contrato de Suporte
+
+O **Contrato de Suporte** define como será realizado o atendimento aos usuários da plataforma após sua implantação, especificando os canais de atendimento disponíveis, os horários de funcionamento, os níveis de prioridade para resolução de problemas, os prazos estimados para atendimento e os serviços contemplados pelo suporte técnico, como correção de falhas, esclarecimento de dúvidas e auxílio na utilização do sistema.
+
+## Acordo de Confidencialidade (NDA)
+
+O **Acordo de Confidencialidade**, também conhecido como Non-Disclosure Agreement (NDA), tem como finalidade proteger informações confidenciais relacionadas ao projeto. Por meio desse documento, desenvolvedores, parceiros, fornecedores e demais envolvidos comprometem-se a manter sigilo sobre informações técnicas, financeiras, estratégicas e comerciais do sistema, impedindo a divulgação não autorizada de dados sensíveis durante e após o desenvolvimento do projeto.
+
+## Considerações
+
+A utilização desses documentos jurídicos contribui para a segurança, transparência e confiabilidade do C.O.G.I.T.O., estabelecendo regras claras para a utilização da plataforma e garantindo maior proteção tanto aos usuários quanto aos responsáveis pelo sistema. Além disso, esses instrumentos fortalecem a conformidade legal do projeto, especialmente em relação à proteção de dados pessoais, à prestação de serviços digitais e às relações contratuais estabelecidas entre as partes envolvidas.
