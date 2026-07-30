@@ -1,44 +1,44 @@
 # Prototipagem
 
-* Requisitos Funcionais
+##  Requisitos Funcionais
 
 Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma plataforma de controle financeiro pessoal.
 
-O módulo de **Cadastro** permite o registro do usuário coletando apenas dados essenciais — nome, idade, e-mail, senha, objetivo financeiro e faixa de renda aproximada —, seguindo o princípio de minimização de dados da LGPD e sem solicitar informações sensíveis como CPF. Integrações futuras com bancos devem ocorrer por meios seguros, como o Open Finance Brasil.
+* O módulo de **Cadastro** permite o registro do usuário coletando apenas dados essenciais — nome, idade, e-mail, senha, objetivo financeiro e faixa de renda aproximada —, seguindo o princípio de minimização de dados da LGPD e sem solicitar informações sensíveis como CPF. Integrações futuras com bancos devem ocorrer por meios seguros, como o Open Finance Brasil.
 
-O **Login** permite o acesso à conta por e-mail e senha, com opção de "lembrar usuário", recuperação de senha por link enviado ao e-mail cadastrado e validações de segurança adicionais.
+* * O **Login** permite o acesso à conta por e-mail e senha, com opção de "lembrar usuário", recuperação de senha por link enviado ao e-mail cadastrado e validações de segurança adicionais.
 
-A **Vinculação bancária** conecta as contas financeiras do usuário ao sistema seguindo o padrão do Open Finance Brasil, com seleção do banco, autorização explícita do usuário, sincronização automática ou manual das transações e indicação do status da conexão.
+* A **Vinculação bancária** conecta as contas financeiras do usuário ao sistema seguindo o padrão do Open Finance Brasil, com seleção do banco, autorização explícita do usuário, sincronização automática ou manual das transações e indicação do status da conexão.
 
-Os **Lançamentos** permitem o registro manual de movimentações não captadas automaticamente, com tipo (receita, despesa ou transferência), valor, categoria, data, recorrência, descrição opcional e anexo de comprovante.
+* Os **Lançamentos** permitem o registro manual de movimentações não captadas automaticamente, com tipo (receita, despesa ou transferência), valor, categoria, data, recorrência, descrição opcional e anexo de comprovante.
 
-O **Dashboard** é a tela inicial, trazendo saudação personalizada, saldo disponível (com opção de ocultar por privacidade), resumo de receitas e despesas do período e um indicador visual de saúde financeira.
+* O **Dashboard** é a tela inicial, trazendo saudação personalizada, saldo disponível (com opção de ocultar por privacidade), resumo de receitas e despesas do período e um indicador visual de saúde financeira.
 
-As **Metas financeiras** permitem definir e acompanhar objetivos ao longo do tempo, com nome, valor objetivo, valor acumulado, data limite, progresso visual e descrição.
+* As **Metas financeiras** permitem definir e acompanhar objetivos ao longo do tempo, com nome, valor objetivo, valor acumulado, data limite, progresso visual e descrição.
 
-Os **Relatórios** trazem análises mais detalhadas que o dashboard, com resumo do período, gráfico de linha da evolução de despesas, gráfico circular por categoria, lista de categorias com percentuais e ranking de gastos.
+* Os **Relatórios** trazem análises mais detalhadas que o dashboard, com resumo do período, gráfico de linha da evolução de despesas, gráfico circular por categoria, lista de categorias com percentuais e ranking de gastos.
 
-O **Cogito AI** é o assistente financeiro via chat que acessa os dados registrados para identificar padrões, sugerir metas e orçamentos personalizados e apoiar o planejamento financeiro do usuário.
+* O **Cogito AI** é o assistente financeiro via chat que acessa os dados registrados para identificar padrões, sugerir metas e orçamentos personalizados e apoiar o planejamento financeiro do usuário.
 
-As **Notificações** mantêm o usuário informado sobre movimentações, orçamento, lançamentos recorrentes, metas, sugestões do Cogito AI e mensagens do sistema.
+* As **Notificações** mantêm o usuário informado sobre movimentações, orçamento, lançamentos recorrentes, metas, sugestões do Cogito AI e mensagens do sistema.
 
-* Requisitos Não Funcionais
+##  Requisitos Não Funcionais
 
-As **Preferências do usuário** permitem personalizar o sistema conforme hábitos e necessidades: tema claro ou escuro, configurações de segurança, preferências de notificação, tamanho de fonte, idioma, moeda padrão e exportação de dados.
+* As **Preferências do usuário** permitem personalizar o sistema conforme hábitos e necessidades: tema claro ou escuro, configurações de segurança, preferências de notificação, tamanho de fonte, idioma, moeda padrão e exportação de dados.
 
-O **Desempenho** garante respostas rápidas: inicialização em até 2 segundos, navegação em até 1 segundo, sincronização bancária em até 10 segundos e resposta do Cogito AI em até 3 segundos.
+* O **Desempenho** garante respostas rápidas: inicialização em até 2 segundos, navegação em até 1 segundo, sincronização bancária em até 10 segundos e resposta do Cogito AI em até 3 segundos.
 
-A **Disponibilidade** garante acesso constante, com uptime mínimo de 99,5%, backup automático diário, retenção de dados por no mínimo 90 dias e modo offline para dados já carregados.
+* A **Disponibilidade** garante acesso constante, com uptime mínimo de 99,5%, backup automático diário, retenção de dados por no mínimo 90 dias e modo offline para dados já carregados.
 
-A **Usabilidade** garante uma interação simples e intuitiva, seguindo as diretrizes WCAG 2.1 nível AA, com linguagem clara e principais ações realizáveis em até 3 interações.
+* A **Usabilidade** garante uma interação simples e intuitiva, seguindo as diretrizes WCAG 2.1 nível AA, com linguagem clara e principais ações realizáveis em até 3 interações.
 
-A **Compatibilidade** garante funcionamento em iOS 15+ e Android 10+, adaptação aos temas do dispositivo e suporte a fontes dinâmicas e configurações de acessibilidade do sistema operacional.
+* A **Compatibilidade** garante funcionamento em iOS 15+ e Android 10+, adaptação aos temas do dispositivo e suporte a fontes dinâmicas e configurações de acessibilidade do sistema operacional.
 
-A **Privacidade** garante o tratamento seguro dos dados conforme a LGPD, com consentimento explícito, exportação e exclusão de dados a qualquer momento e nenhum compartilhamento com terceiros sem autorização.
+* A **Privacidade** garante o tratamento seguro dos dados conforme a LGPD, com consentimento explícito, exportação e exclusão de dados a qualquer momento e nenhum compartilhamento com terceiros sem autorização.
 
-A **Mensalidade** define o modelo de acesso: plano gratuito com funcionalidades essenciais e plano Plus com recursos avançados, como uso completo do assistente e relatórios mais completos, gerenciado via App Store e Google Play.
+* A **Mensalidade** define o modelo de acesso: plano gratuito com funcionalidades essenciais e plano Plus com recursos avançados, como uso completo do assistente e relatórios mais completos, gerenciado via App Store e Google Play.
 
-* Personas
+##  Personas
 
 Personas representando os principais perfis de usuários do sistema.
 
