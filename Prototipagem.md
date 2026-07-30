@@ -145,3 +145,57 @@ Define o modelo de acesso aos recursos do sistema, disponibilizando funcionalida
 - Plano gratuito: acesso às funcionalidades essenciais;
 - Plano Plus: acesso a recursos avançados, como uso completo do assistente inteligente, histórico detalhado e relatórios mais completos;
 - Gerenciamento de assinatura: realizado por meio das plataformas App Store e Google Play.
+
+## Personas
+
+Personas representando os principais perfis de usuários do sistema.
+
+Persona 1 – Larissa Almeida
+
+Larissa tem 32 anos, trabalha como assistente administrativa (CLT) e recebe cerca de R$ 4.000 por mês. Vive em contexto urbano, com rotina estável mas financeiramente apertada. Já acumulou R$ 40.000 em reserva, mas esse valor vem diminuindo aos poucos por gastos pequenos e recorrentes que passam despercebidos.
+* Idade: 32 anos;
+* Profissão: assistente administrativa (CLT);
+* Objetivos: juntar R$ 55.000 para dar entrada em um imóvel dentro de dois anos e financiar o restante a longo prazo;
+* Dificuldades: sensação constante de que o dinheiro "desaparece", não anota gastos de forma estruturada, mistura o dinheiro da reserva com o do dia a dia, decisões financeiras baseadas em percepção e não em dados;
+* Conhecimentos tecnológicos: básico, controle financeiro mais reativo do que planejado;
+* Necessidades: clareza visual sobre para onde o dinheiro está indo, alertas quando os gastos saem do padrão, separação simples entre gasto, reserva e objetivo, e ajuda para transformar o plano da casa própria em algo realista.
+
+Persona 2 – Lucas Ferreira
+
+Lucas tem 20 anos, cursa faculdade e concilia os estudos com um trabalho de meio período, recebendo cerca de R$ 1.600 por mês. Vive no limite do orçamento, sem reserva de emergência estruturada, e qualquer imprevisto já desestabiliza sua situação financeira.
+* Idade: 20 anos;
+* Profissão: estudante universitário e trabalhador de meio período;
+* Objetivos: passar o mês sem aperto, evitar dívidas, começar a guardar dinheiro e conquistar mais independência financeira; no futuro, viajar, trocar de celular ou fazer intercâmbio;
+* Dificuldades: sensação constante de aperto financeiro, dificuldade em dizer "não" para gastos sociais, não sabe exatamente quanto pode gastar, evita olhar para a própria situação financeira por ansiedade;
+* Conhecimentos tecnológicos: baixo conhecimento sobre organização financeira, mas aberto a aprender de forma simples e prática;
+* Necessidades: app simples e rápido de usar, acompanhamento quase em tempo real do saldo disponível, alertas claros ao se aproximar do limite, e funcionalidades diretas como "quanto ainda posso gastar hoje".
+
+Persona 3 – Rafael Martins
+
+Rafael tem 28 anos, trabalha como vendedor em uma loja de eletrônicos e recebe em média R$ 2.800 por mês, variando conforme comissões. Não possui reserva consistente e frequentemente entra em ciclos de "ganhar mais e gastar mais".
+* Idade: 28 anos;
+* Profissão: vendedor;
+* Objetivos: quitar dívidas acumuladas no cartão de crédito, construir uma reserva de emergência e, no médio prazo, comprar uma moto;
+* Dificuldades: renda variável dificulta o planejamento, dificuldade em controlar o uso do crédito, acúmulo de parcelas, ansiedade pela falta de previsibilidade;
+* Conhecimentos tecnológicos: acompanha o saldo bancário de forma superficial, sem registrar gastos ou planejar o mês;
+* Necessidades: app que se adapte à renda variável, cálculo automático de quanto pode gastar com base no que recebeu, previsão de gastos futuros, controle de parcelas, alertas de risco financeiro e sugestões automáticas de quanto guardar em meses bons.
+
+Persona 4 – Camila Rocha
+
+Camila tem 35 anos, é designer freelancer, com renda média de R$ 3.500 por mês, sem valor fixo garantido. Não possui separação clara entre dinheiro pessoal e profissional, o que gera confusão em seu controle financeiro.
+* Idade: 35 anos;
+* Profissão: designer freelancer;
+* Objetivos: criar uma reserva de segurança que cubra pelo menos 6 meses de despesas e organizar melhor o fluxo de caixa para investir no próprio negócio (cursos, equipamentos, marketing pessoal);
+* Dificuldades: falta de previsibilidade da renda, dificuldade em separar finanças pessoais das profissionais, controle financeiro inconsistente (abandona o registro rapidamente);
+* Conhecimentos tecnológicos: conhecimento básico sobre finanças, mas dificuldade em aplicar na prática devido à instabilidade da renda;
+* Necessidades: app que separe automaticamente finanças pessoais e profissionais, projeção de renda, média mensal inteligente, planejamento com base em cenários, e alertas/recomendações para manter constância.
+
+Persona 5 – Dona Neusa Carvalho
+
+Dona Neusa tem 61 anos, é aposentada e recebe um benefício mensal de R$ 1.900. Vive sozinha, com rotina simples, e grande parte da renda é destinada a despesas essenciais como alimentação, contas da casa e medicamentos.
+* Idade: 61 anos;
+* Profissão: aposentada;
+* Objetivos: manter independência financeira sem depender dos filhos, guardar um pequeno valor mensal para emergências de saúde, e ter mais tranquilidade ao lidar com dinheiro;
+* Dificuldades: orçamento extremamente apertado, pouca familiaridade com tecnologia e ferramentas digitais, controle financeiro feito de forma básica ("de cabeça");
+* Conhecimentos tecnológicos: baixa educação digital, pouca exposição a métodos modernos de organização financeira;
+* Necessidades: app extremamente simples, com interface clara e letras grandes, registro fácil de gastos, resumo mensal automático, alertas de contas a pagar e lembretes.
