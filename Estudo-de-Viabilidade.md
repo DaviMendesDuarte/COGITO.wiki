@@ -1,5 +1,3 @@
-# Estudo de Viabilidade
-
 O projeto consiste no desenvolvimento de um sistema mobile de análise financeira, construído em **Flutter (Dart)** para a interface e utilizando **MySQL** como sistema gerenciador de banco de dados. Este documento apresenta a viabilidade do projeto sob quatro perspectivas: operacional, técnica, econômica e de cronograma.
 
 ## Viabilidade Operacional
