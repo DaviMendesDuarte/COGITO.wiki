@@ -4,7 +4,8 @@
 
 Esta seção lista tudo o que o sistema deverá fazer, com uma descrição clara de cada requisito. O sistema é uma plataforma de controle financeiro pessoal.
 
-** 01 – Cadastro**
+** 01 – Cadastro **
+
 Permite o registro do usuário no sistema, coletando apenas os dados essenciais para identificação e funcionamento da plataforma.
 - Dados coletados: nome ou nome de usuário, idade ou data de nascimento, e-mail, senha, objetivo financeiro (organizar gastos, controlar orçamento, planejar finanças) e faixa de renda aproximada;
 - Segue o princípio de minimização de dados estabelecido pela LGPD;
