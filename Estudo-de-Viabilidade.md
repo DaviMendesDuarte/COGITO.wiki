@@ -18,15 +18,11 @@ Para o versionamento do código e colaboração entre os integrantes da equipe, 
 
 Do ponto de vista de infraestrutura física, o projeto exige computadores para o desenvolvimento e dois smartphones para testes práticos da aplicação, sendo os dispositivos móveis indispensáveis para validar desempenho, compatibilidade e experiência do usuário em condições reais de uso. As máquinas de desenvolvimento precisam atender a requisitos mínimos de processador (1,6 GHz), memória RAM (1 GB, com recomendação de 4 GB ou mais) e espaço em disco (entre 200 MB e 1 GB). Os softwares utilizados possuem compatibilidade com Windows (7, 8, 10 ou 11, 64 bits), macOS (10.11 ou superior, 64 bits) e distribuições Linux como Debian, Ubuntu 20.04+, Red Hat Enterprise Linux 8+ e Fedora 36+, em arquiteturas ARM64 ou x64, o que amplia a flexibilidade de ambiente de trabalho da equipe.
 
-Como funcionalidade adicional, está prevista a integração de um chatbot via API oficial do WhatsApp, o que ampliaria a acessibilidade do sistema ao permitir consultas financeiras e notificações automatizadas por meio de uma plataforma de mensagens amplamente utilizada no Brasil.
-
 ## Viabilidade Econômica
 
 Os custos do projeto foram estimados considerando um cenário próximo ao de um desenvolvimento profissional, com atenção à qualidade técnica e à conformidade legal. A aquisição de dois smartphones, orçada em R$ 3.000,00, justifica-se pela necessidade de testes em ambiente real, permitindo validar desempenho, responsividade e compatibilidade entre diferentes dispositivos. A hospedagem em servidor na nuvem, com custo estimado de R$ 320,00 para oito meses, é essencial para disponibilizar o banco de dados remotamente, com armazenamento seguro e acesso contínuo.
 
 A licença do Microsoft 365, no valor de R$ 359,00, será utilizada tanto para organização dos dados financeiros no Excel quanto para a formatação do TCC conforme as normas acadêmicas. O registro de domínio próprio, orçado em R$ 40,00, agrega credibilidade e profissionalismo ao projeto, simulando um produto com potencial real de mercado. As impressões físicas do trabalho, exigência institucional, foram estimadas em R$ 60,00, considerando cerca de 300 folhas a um custo médio de R$ 0,20 cada.
-
-Por fim, a implementação do chatbot via API do WhatsApp foi orçada em R$ 1.200,00 para oito meses, valor que considera a mensalidade de uma plataforma intermediadora e as taxas cobradas por conversa. Somando todos os itens, o custo total estimado do projeto é de **R$ 4.979,00**. Vale destacar que parte dos equipamentos pode já pertencer aos integrantes do grupo, o que tende a reduzir significativamente o custo final — ainda assim, a estimativa apresentada reflete um cenário realista de implementação profissional do sistema.
 
 ## Cronograma e Planejamento
 
