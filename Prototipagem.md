@@ -1,4 +1,4 @@
-* #Prototipação
+ #Prototipação
 
 
 ## Requisitos Funcionais
@@ -81,8 +81,8 @@ Assistente financeiro inteligente integrado ao sistema, acessível via chat, que
 
  09 – Notificação
  Mantém o usuário informado sobre eventos importantes relacionados às suas finanças.
-* Alertas de movimentações financeiras;
-* Notificações de orçamento;
+*  Alertas de movimentações financeiras;
+*  Notificações de orçamento;
 *  Lembranças de lanços recorrentes;
 *  Atualizacões de metas financeiras;
 *  Sugestões do assistente Cogito AI;
