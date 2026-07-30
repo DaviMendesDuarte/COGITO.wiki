@@ -1,5 +1,3 @@
-# Prototipagem
-
 ##  Requisitos Funcionais
 
 Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma plataforma de controle financeiro pessoal.
