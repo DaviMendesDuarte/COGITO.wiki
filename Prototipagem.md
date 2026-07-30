@@ -4,39 +4,39 @@
 
 Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma plataforma de controle financeiro pessoal.
 
-O módulo de **Cadastro** permite o registro do usuário no sistema, coletando apenas os dados essenciais para identificação e funcionamento da plataforma, como nome ou nome de usuário, idade ou data de nascimento, e-mail, senha, objetivo financeiro (organizar gastos, controlar orçamento, planejar finanças) e faixa de renda aproximada. O processo segue o princípio de minimização de dados estabelecido pela LGPD, não solicitando dados sensíveis como CPF ou informações bancárias completas. Integrações futuras com bancos devem ocorrer por meios seguros e autorizados, como o Open Finance Brasil.
+O módulo de **Cadastro** permite o registro do usuário coletando apenas dados essenciais — nome, idade, e-mail, senha, objetivo financeiro e faixa de renda aproximada —, seguindo o princípio de minimização de dados da LGPD e sem solicitar informações sensíveis como CPF. Integrações futuras com bancos devem ocorrer por meios seguros, como o Open Finance Brasil.
 
-O **Login** permite que o usuário acesse sua conta de forma segura por meio de e-mail e senha. O sistema conta com a opção "lembrar usuário", que mantém o login salvo no dispositivo, além de um mecanismo de recuperação de senha via link enviado ao e-mail cadastrado e de validações de segurança adicionais para proteger o acesso à conta.
+O **Login** permite o acesso à conta por e-mail e senha, com opção de "lembrar usuário", recuperação de senha por link enviado ao e-mail cadastrado e validações de segurança adicionais.
 
-A **Vinculação bancária** permite conectar as contas financeiras do usuário ao sistema, possibilitando o acesso automatizado às movimentações bancárias. A integração segue o padrão do Open Finance Brasil, garantindo segurança e transparência no compartilhamento de dados, com seleção do banco pelo usuário e autorização explícita para o compartilhamento das informações. A sincronização das transações pode ocorrer de forma automática ou manual, com indicação do status da conexão (conectada, desconectada ou aguardando autorização) e atualização contínua das informações financeiras, como entradas, saídas e histórico de movimentações.
+A **Vinculação bancária** conecta as contas financeiras do usuário ao sistema seguindo o padrão do Open Finance Brasil, com seleção do banco, autorização explícita do usuário, sincronização automática ou manual das transações e indicação do status da conexão.
 
-Os **Lançamentos** permitem o registro manual de movimentações financeiras, especialmente em casos não captados automaticamente pela integração bancária. Cada lançamento contempla o tipo de movimentação (receitas, despesas ou transferências), o valor da transação, a categoria (alimentação, transporte, moradia, entre outras), a data, a recorrência (mensal, semanal), uma descrição ou observação opcional e a possibilidade de anexar comprovante.
+Os **Lançamentos** permitem o registro manual de movimentações não captadas automaticamente, com tipo (receita, despesa ou transferência), valor, categoria, data, recorrência, descrição opcional e anexo de comprovante.
 
-O **Dashboard** funciona como a tela inicial do sistema, apresentando de forma rápida e visual a situação financeira atual do usuário. Nele constam uma saudação personalizada com nome do usuário e data atual, o saldo disponível — com opção de ocultar ou exibir por privacidade —, o resumo de receitas e de despesas do período e um indicador visual de saúde financeira, representando o equilíbrio entre entradas e saídas.
+O **Dashboard** é a tela inicial, trazendo saudação personalizada, saldo disponível (com opção de ocultar por privacidade), resumo de receitas e despesas do período e um indicador visual de saúde financeira.
 
-As **Metas financeiras** permitem ao usuário definir e acompanhar objetivos financeiros ao longo do tempo, como economizar um valor específico ou reduzir gastos. Cada meta possui nome, valor objetivo, valor atual acumulado, data limite, um indicador visual de progresso e uma descrição.
+As **Metas financeiras** permitem definir e acompanhar objetivos ao longo do tempo, com nome, valor objetivo, valor acumulado, data limite, progresso visual e descrição.
 
-Os **Relatórios** apresentam análises mais detalhadas do que o dashboard, transformando os dados registrados em gráficos e indicadores. Incluem um resumo financeiro do período, um gráfico de linha com a evolução das despesas ao longo do tempo, um gráfico circular com a distribuição de gastos por categoria, uma lista detalhada de categorias com seus respectivos percentuais e um ranking de gastos organizado da maior para a menor categoria.
+Os **Relatórios** trazem análises mais detalhadas que o dashboard, com resumo do período, gráfico de linha da evolução de despesas, gráfico circular por categoria, lista de categorias com percentuais e ranking de gastos.
 
-O **Cogito AI** é o assistente financeiro inteligente integrado ao sistema, acessível via chat, que auxilia o usuário na interpretação de suas informações financeiras. Ele tem acesso aos dados registrados (receitas, despesas, categorias, histórico), identifica padrões de comportamento financeiro, sugere metas financeiras personalizadas e orçamentos, e apoia o planejamento financeiro do usuário.
+O **Cogito AI** é o assistente financeiro via chat que acessa os dados registrados para identificar padrões, sugerir metas e orçamentos personalizados e apoiar o planejamento financeiro do usuário.
 
-As **Notificações** mantêm o usuário informado sobre eventos importantes relacionados às suas finanças, incluindo alertas de movimentações financeiras, notificações de orçamento, lembretes de lançamentos recorrentes, atualizações de metas financeiras, sugestões do assistente Cogito AI e mensagens gerais do sistema.
+As **Notificações** mantêm o usuário informado sobre movimentações, orçamento, lançamentos recorrentes, metas, sugestões do Cogito AI e mensagens do sistema.
 
 ## Requisitos Não Funcionais
 
-As **Preferências do usuário** permitem que cada pessoa personalize o funcionamento do sistema de acordo com suas necessidades e hábitos de utilização, tornando a experiência mais confortável, segura e adaptada ao perfil de cada usuário. Entre as opções disponíveis estão o tema da interface (claro ou escuro), configurações de segurança como alteração de senha, preferências de notificação, tamanho da fonte, idioma do sistema, moeda padrão para exibição de valores financeiros e a possibilidade de exportar dados financeiros para arquivos ou relatórios externos.
+As **Preferências do usuário** permitem personalizar o sistema conforme hábitos e necessidades: tema claro ou escuro, configurações de segurança, preferências de notificação, tamanho de fonte, idioma, moeda padrão e exportação de dados.
 
-O requisito de **Desempenho** garante que o sistema responda de forma rápida e eficiente às ações do usuário, mantendo a usabilidade e evitando lentidão ou frustrações no dia a dia. O tempo de inicialização do aplicativo deve ser de até 2 segundos, o tempo de resposta das telas de até 1 segundo, a sincronização bancária deve atualizar os dados financeiros em até 10 segundos e o assistente Cogito AI deve retornar suas interações em até 3 segundos.
+O **Desempenho** garante respostas rápidas: inicialização em até 2 segundos, navegação em até 1 segundo, sincronização bancária em até 10 segundos e resposta do Cogito AI em até 3 segundos.
 
-A **Disponibilidade** garante que o sistema permaneça acessível e operacional na maior parte do tempo, permitindo que o usuário consulte suas informações financeiras sempre que necessário. O tempo de disponibilidade (uptime) deve ser de no mínimo 99,5%, com backup automático diário, retenção dos dados por, no mínimo, 90 dias, e um modo offline que garanta acesso a dados previamente carregados mesmo sem conexão com a internet.
+A **Disponibilidade** garante acesso constante, com uptime mínimo de 99,5%, backup automático diário, retenção de dados por no mínimo 90 dias e modo offline para dados já carregados.
 
-A **Usabilidade** garante que o usuário consiga interagir com o sistema de forma simples, intuitiva e eficiente, independentemente do seu nível de conhecimento tecnológico. A interface é desenvolvida conforme as diretrizes WCAG 2.1 nível AA, com textos simples, claros e motivadores, e um fluxo de navegação que permite realizar as principais ações em no máximo 3 interações (toques ou cliques).
+A **Usabilidade** garante uma interação simples e intuitiva, seguindo as diretrizes WCAG 2.1 nível AA, com linguagem clara e principais ações realizáveis em até 3 interações.
 
-A **Compatibilidade** garante que o sistema funcione corretamente em diferentes dispositivos e ambientes tecnológicos, permitindo que o maior número possível de usuários tenha acesso à aplicação. O sistema oferece suporte a iOS 15+ e Android 10+, adapta-se aos temas definidos no dispositivo (claro/escuro) e é compatível com fontes dinâmicas e configurações de acessibilidade do sistema operacional.
+A **Compatibilidade** garante funcionamento em iOS 15+ e Android 10+, adaptação aos temas do dispositivo e suporte a fontes dinâmicas e configurações de acessibilidade do sistema operacional.
 
-A **Privacidade** garante a proteção dos dados do usuário, assegurando que informações pessoais e financeiras sejam tratadas de forma segura, transparente e em conformidade com a LGPD. O sistema exige consentimento explícito para a coleta e uso das informações, permite a exportação dos dados a qualquer momento, oferece a opção de exclusão completa dos dados do usuário e não realiza compartilhamento com terceiros sem autorização.
+A **Privacidade** garante o tratamento seguro dos dados conforme a LGPD, com consentimento explícito, exportação e exclusão de dados a qualquer momento e nenhum compartilhamento com terceiros sem autorização.
 
-A **Mensalidade** define o modelo de acesso aos recursos do sistema, disponibilizando funcionalidades conforme o plano escolhido pelo usuário. O plano gratuito oferece acesso às funcionalidades essenciais, enquanto o plano Plus disponibiliza recursos avançados, como uso completo do assistente inteligente, histórico detalhado e relatórios mais completos, com o gerenciamento da assinatura realizado por meio das plataformas App Store e Google Play.
+A **Mensalidade** define o modelo de acesso: plano gratuito com funcionalidades essenciais e plano Plus com recursos avançados, como uso completo do assistente e relatórios mais completos, gerenciado via App Store e Google Play.
 
 ## Personas
 
