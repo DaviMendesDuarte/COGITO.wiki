@@ -88,4 +88,61 @@ Assistente financeiro inteligente integrado ao sistema, acessível via chat, que
 *  Sugestões do assistente Cogito AI;
 *  Mensagens gerais do sistema.
 
+
 ## Requisitos Não Funcionais
+
+ 01 – Preferências do usuário
+
+Permite que cada pessoa personalize o funcionamento do sistema de acordo com suas necessidades e hábitos de utilização, tornando a experiência mais confortável, segura e adaptada ao perfil de cada usuário.
+- Tema da interface: modo claro ou escuro;
+- Configurações de segurança: alteração de senha e outros ajustes de proteção da conta;
+- Preferências de notificação: definição de quais alertas o usuário deseja receber;
+- Tamanho da fonte;
+- Idioma do sistema;
+- Moeda padrão para exibição de valores financeiros;
+- Exportação de dados: possibilidade de exportar informações financeiras para arquivos ou relatórios externos.
+
+ 02 – Desempenho
+
+Garante que o sistema responda de forma rápida e eficiente às ações do usuário, mantendo a usabilidade e evitando lentidão ou frustrações no dia a dia.
+- Tempo de inicialização do aplicativo: até 2 segundos;
+- Tempo de resposta das telas: carregamento e navegação em até 1 segundo;
+- Sincronização bancária: atualização de dados financeiros em até 10 segundos;
+- Resposta do assistente "Cogito AI": retorno das interações em até 3 segundos.
+
+ 03 – Disponibilidade
+
+Garante que o sistema permaneça acessível e operacional na maior parte do tempo, permitindo que o usuário consulte suas informações financeiras sempre que necessário.
+- Tempo de disponibilidade (uptime): mínimo de 99,5%;
+- Backup automático: cópias de segurança diárias;
+- Retenção de dados: armazenamento dos backups por, no mínimo, 90 dias;
+- Modo offline: acesso a dados previamente carregados mesmo sem conexão com a internet.
+
+ 04 – Usabilidade
+
+Garante que o usuário consiga interagir com o sistema de forma simples, intuitiva e eficiente, independentemente do seu nível de conhecimento tecnológico.
+- Acessibilidade: interface desenvolvida conforme as diretrizes WCAG 2.1 nível AA;
+- Linguagem: textos simples, claros e motivadores;
+- Fluxo de navegação: principais ações realizáveis em no máximo 3 interações (toques ou cliques).
+
+ 05 – Compatibilidade
+
+Garante que o sistema funcione corretamente em diferentes dispositivos e ambientes tecnológicos, permitindo que o maior número possível de usuários tenha acesso à aplicação.
+- Sistemas operacionais: suporte a iOS 15+ e Android 10+;
+- Integração com o sistema: adaptação aos temas definidos no dispositivo (claro/escuro);
+- Acessibilidade do dispositivo: suporte a fontes dinâmicas e configurações de acessibilidade do sistema operacional.
+
+ 06 – Privacidade
+
+Garante a proteção dos dados do usuário, assegurando que informações pessoais e financeiras sejam tratadas de forma segura, transparente e em conformidade com a LGPD.
+- Consentimento de dados: autorização explícita para coleta e uso das informações;
+- Exportação de dados: possibilidade de exportar as informações a qualquer momento;
+- Exclusão de dados: opção de apagar completamente os dados do usuário;
+- Compartilhamento de dados: não compartilhamento com terceiros sem autorização.
+
+ 07 – Mensalidade
+
+Define o modelo de acesso aos recursos do sistema, disponibilizando funcionalidades conforme o plano escolhido pelo usuário.
+- Plano gratuito: acesso às funcionalidades essenciais;
+- Plano Plus: acesso a recursos avançados, como uso completo do assistente inteligente, histórico detalhado e relatórios mais completos;
+- Gerenciamento de assinatura: realizado por meio das plataformas App Store e Google Play.
