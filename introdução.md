@@ -72,7 +72,6 @@ Entre as principais funcionalidades do sistema estão:
 
 Com essas funcionalidades, o sistema proporciona maior organização das informações, facilidade no acompanhamento das finanças, redução de erros, apoio ao planejamento financeiro e maior segurança na tomada de decisões. Dessa forma, o usuário passa a possuir uma visão completa de sua situação financeira, contribuindo para uma administração mais eficiente dos seus recursos.
 
-<br>
 
 ---
 ---
