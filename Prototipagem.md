@@ -6,7 +6,7 @@ Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma platafor
 
 * O módulo de **Cadastro** permite o registro do usuário coletando apenas dados essenciais — nome, idade, e-mail, senha, objetivo financeiro e faixa de renda aproximada —, seguindo o princípio de minimização de dados da LGPD e sem solicitar informações sensíveis como CPF. Integrações futuras com bancos devem ocorrer por meios seguros, como o Open Finance Brasil.
 
-* * O **Login** permite o acesso à conta por e-mail e senha, com opção de "lembrar usuário", recuperação de senha por link enviado ao e-mail cadastrado e validações de segurança adicionais.
+* O **Login** permite o acesso à conta por e-mail e senha, com opção de "lembrar usuário", recuperação de senha por link enviado ao e-mail cadastrado e validações de segurança adicionais.
 
 * A **Vinculação bancária** conecta as contas financeiras do usuário ao sistema seguindo o padrão do Open Finance Brasil, com seleção do banco, autorização explícita do usuário, sincronização automática ou manual das transações e indicação do status da conexão.
 
