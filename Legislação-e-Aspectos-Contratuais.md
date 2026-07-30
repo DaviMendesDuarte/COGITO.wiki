@@ -76,8 +76,3 @@
 | **ABNT NBR 17060** — Acessibilidade em Aplicações Móveis | Diretrizes de acessibilidade para apps. | Ajuste de fonte, compatibilidade com recursos de acessibilidade do Android/iOS, alto contraste e interface organizada. |
 | **ABNT NBR ISO/IEC 12207** — Processos do Ciclo de Vida de Software | Boas práticas de desenvolvimento. | Levantamento de requisitos, análise, desenvolvimento, testes, implantação e manutenção. |
 | **ABNT NBR ISO/IEC 27001** | Versão brasileira da norma de segurança da informação. | Proteção de dados financeiros, autenticação segura, criptografia, backups e controle de acesso. |
-
-
-
-
-fnikldçv sdzop
