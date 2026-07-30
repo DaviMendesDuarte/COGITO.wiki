@@ -4,201 +4,53 @@
 
 Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma plataforma de controle financeiro pessoal.
 
-01 – Cadastro
+O módulo de **Cadastro** permite o registro do usuário no sistema, coletando apenas os dados essenciais para identificação e funcionamento da plataforma, como nome ou nome de usuário, idade ou data de nascimento, e-mail, senha, objetivo financeiro (organizar gastos, controlar orçamento, planejar finanças) e faixa de renda aproximada. O processo segue o princípio de minimização de dados estabelecido pela LGPD, não solicitando dados sensíveis como CPF ou informações bancárias completas. Integrações futuras com bancos devem ocorrer por meios seguros e autorizados, como o Open Finance Brasil.
 
-Permite o registro do usuário no sistema, coletando apenas os dados essenciais para identificação e funcionamento da plataforma.
-* Dados coletados: nome ou nome de usuário, idade ou data de nascimento, e-mail, senha, objetivo financeiro (organizar gastos, controlar orçamento, planejar finanças) e faixa de renda aproximada;
-* Segue o princípio de minimização de dados estabelecido pela LGPD;
-* Não solicita dados sensíveis como CPF ou informações bancárias completas;
-* Integrações futuras com bancos devem ocorrer por meios seguros e autorizados, como o Open Finance Brasil.
+O **Login** permite que o usuário acesse sua conta de forma segura por meio de e-mail e senha. O sistema conta com a opção "lembrar usuário", que mantém o login salvo no dispositivo, além de um mecanismo de recuperação de senha via link enviado ao e-mail cadastrado e de validações de segurança adicionais para proteger o acesso à conta.
 
-02 – Login
+A **Vinculação bancária** permite conectar as contas financeiras do usuário ao sistema, possibilitando o acesso automatizado às movimentações bancárias. A integração segue o padrão do Open Finance Brasil, garantindo segurança e transparência no compartilhamento de dados, com seleção do banco pelo usuário e autorização explícita para o compartilhamento das informações. A sincronização das transações pode ocorrer de forma automática ou manual, com indicação do status da conexão (conectada, desconectada ou aguardando autorização) e atualização contínua das informações financeiras, como entradas, saídas e histórico de movimentações.
 
-Permite que o usuário acesse sua conta de forma segura por meio de e-mail e senha.
-* Autenticação via e-mail e senha;
-* Opção de "lembrar usuário": mantém o login salvo no dispositivo;
-* Recuperação de senha: via link enviado ao e-mail cadastrado;
-* Validações de segurança adicionais para proteger o acesso à conta.
+Os **Lançamentos** permitem o registro manual de movimentações financeiras, especialmente em casos não captados automaticamente pela integração bancária. Cada lançamento contempla o tipo de movimentação (receitas, despesas ou transferências), o valor da transação, a categoria (alimentação, transporte, moradia, entre outras), a data, a recorrência (mensal, semanal), uma descrição ou observação opcional e a possibilidade de anexar comprovante.
 
-03 – Vinculação bancária
+O **Dashboard** funciona como a tela inicial do sistema, apresentando de forma rápida e visual a situação financeira atual do usuário. Nele constam uma saudação personalizada com nome do usuário e data atual, o saldo disponível — com opção de ocultar ou exibir por privacidade —, o resumo de receitas e de despesas do período e um indicador visual de saúde financeira, representando o equilíbrio entre entradas e saídas.
 
-Permite conectar as contas financeiras do usuário ao sistema, possibilitando o acesso automatizado às movimentações bancárias.
-* Integração seguindo o padrão do Open Finance Brasil, garantindo segurança e transparência no compartilhamento de dados;
-* Seleção do banco pelo usuário;
-* Autorização do usuário para o compartilhamento dos dados;
-* Sincronização automática ou manual das transações;
-* Indicação do status da conexão (conectada, desconectada ou aguardando autorização);
-* Atualização das informações financeiras (entradas, saídas e histórico de movimentações).
+As **Metas financeiras** permitem ao usuário definir e acompanhar objetivos financeiros ao longo do tempo, como economizar um valor específico ou reduzir gastos. Cada meta possui nome, valor objetivo, valor atual acumulado, data limite, um indicador visual de progresso e uma descrição.
 
-04 – Lançamentos
+Os **Relatórios** apresentam análises mais detalhadas do que o dashboard, transformando os dados registrados em gráficos e indicadores. Incluem um resumo financeiro do período, um gráfico de linha com a evolução das despesas ao longo do tempo, um gráfico circular com a distribuição de gastos por categoria, uma lista detalhada de categorias com seus respectivos percentuais e um ranking de gastos organizado da maior para a menor categoria.
 
-Permite o registro manual de movimentações financeiras, especialmente em casos não captados automaticamente pela integração bancária.
-* Tipos de movimentação: receitas, despesas e transferências;
-* Valor da transação;
-* Categoria (alimentação, transporte, moradia, etc.);
-* Data da transação;
-* Recorrência (mensal, semanal);
-* Descrição/observação opcional;
-* Anexo de comprovante.
+O **Cogito AI** é o assistente financeiro inteligente integrado ao sistema, acessível via chat, que auxilia o usuário na interpretação de suas informações financeiras. Ele tem acesso aos dados registrados (receitas, despesas, categorias, histórico), identifica padrões de comportamento financeiro, sugere metas financeiras personalizadas e orçamentos, e apoia o planejamento financeiro do usuário.
 
-05 – Dashboard
-
-Funciona como a tela inicial do sistema, apresentando de forma rápida e visual a situação financeira atual do usuário.
-* Saudação personalizada com nome do usuário e data atual;
-* Saldo disponível, com opção de ocultar/exibir por privacidade;
-* Resumo de receitas do período;
-* Resumo de despesas do período;
-* Indicador visual de saúde financeira, representando o equilíbrio entre entradas e saídas.
-
-06 – Metas financeiras
-
-Permite ao usuário definir e acompanhar objetivos financeiros ao longo do tempo, como economizar um valor específico ou reduzir gastos.
-* Nome da meta;
-* Valor objetivo;
-* Valor atual acumulado;
-* Data limite;
-* Progresso (indicador visual do quanto já foi alcançado);
-* Descrição da meta.
-
-07 – Relatórios
-
-Apresenta análises mais detalhadas do que o dashboard, transformando os dados registrados em gráficos e indicadores.
-* Resumo financeiro do período;
-* Gráfico de linha com a evolução das despesas ao longo do tempo;
-* Gráfico circular com a distribuição de gastos por categoria;
-* Lista detalhada de categorias com seus respectivos percentuais;
-* Ranking de gastos, organizado da maior para a menor categoria.
-
-08 – Cogito AI
-
-Assistente financeiro inteligente integrado ao sistema, acessível via chat, que auxilia o usuário na interpretação de suas informações financeiras.
-* Acesso aos dados registrados (receitas, despesas, categorias, histórico);
-* Identificação de padrões de comportamento financeiro;
-* Sugestão de metas financeiras personalizadas;
-* Sugestão de orçamentos;
-* Apoio ao planejamento financeiro do usuário.
-
-09 – Notificação
-
-Mantém o usuário informado sobre eventos importantes relacionados às suas finanças.
-* Alertas de movimentações financeiras;
-* Notificações de orçamento;
-* Lembretes de lançamentos recorrentes;
-* Atualizações de metas financeiras;
-* Sugestões do assistente Cogito AI;
-* Mensagens gerais do sistema.
+As **Notificações** mantêm o usuário informado sobre eventos importantes relacionados às suas finanças, incluindo alertas de movimentações financeiras, notificações de orçamento, lembretes de lançamentos recorrentes, atualizações de metas financeiras, sugestões do assistente Cogito AI e mensagens gerais do sistema.
 
 ## Requisitos Não Funcionais
 
-01 – Preferências do usuário
+As **Preferências do usuário** permitem que cada pessoa personalize o funcionamento do sistema de acordo com suas necessidades e hábitos de utilização, tornando a experiência mais confortável, segura e adaptada ao perfil de cada usuário. Entre as opções disponíveis estão o tema da interface (claro ou escuro), configurações de segurança como alteração de senha, preferências de notificação, tamanho da fonte, idioma do sistema, moeda padrão para exibição de valores financeiros e a possibilidade de exportar dados financeiros para arquivos ou relatórios externos.
 
-Permite que cada pessoa personalize o funcionamento do sistema de acordo com suas necessidades e hábitos de utilização, tornando a experiência mais confortável, segura e adaptada ao perfil de cada usuário.
-- Tema da interface: modo claro ou escuro;
-- Configurações de segurança: alteração de senha e outros ajustes de proteção da conta;
-- Preferências de notificação: definição de quais alertas o usuário deseja receber;
-- Tamanho da fonte;
-- Idioma do sistema;
-- Moeda padrão para exibição de valores financeiros;
-- Exportação de dados: possibilidade de exportar informações financeiras para arquivos ou relatórios externos.
+O requisito de **Desempenho** garante que o sistema responda de forma rápida e eficiente às ações do usuário, mantendo a usabilidade e evitando lentidão ou frustrações no dia a dia. O tempo de inicialização do aplicativo deve ser de até 2 segundos, o tempo de resposta das telas de até 1 segundo, a sincronização bancária deve atualizar os dados financeiros em até 10 segundos e o assistente Cogito AI deve retornar suas interações em até 3 segundos.
 
-02 – Desempenho
+A **Disponibilidade** garante que o sistema permaneça acessível e operacional na maior parte do tempo, permitindo que o usuário consulte suas informações financeiras sempre que necessário. O tempo de disponibilidade (uptime) deve ser de no mínimo 99,5%, com backup automático diário, retenção dos dados por, no mínimo, 90 dias, e um modo offline que garanta acesso a dados previamente carregados mesmo sem conexão com a internet.
 
-Garante que o sistema responda de forma rápida e eficiente às ações do usuário, mantendo a usabilidade e evitando lentidão ou frustrações no dia a dia.
-- Tempo de inicialização do aplicativo: até 2 segundos;
-- Tempo de resposta das telas: carregamento e navegação em até 1 segundo;
-- Sincronização bancária: atualização de dados financeiros em até 10 segundos;
-- Resposta do assistente "Cogito AI": retorno das interações em até 3 segundos.
+A **Usabilidade** garante que o usuário consiga interagir com o sistema de forma simples, intuitiva e eficiente, independentemente do seu nível de conhecimento tecnológico. A interface é desenvolvida conforme as diretrizes WCAG 2.1 nível AA, com textos simples, claros e motivadores, e um fluxo de navegação que permite realizar as principais ações em no máximo 3 interações (toques ou cliques).
 
-03 – Disponibilidade
+A **Compatibilidade** garante que o sistema funcione corretamente em diferentes dispositivos e ambientes tecnológicos, permitindo que o maior número possível de usuários tenha acesso à aplicação. O sistema oferece suporte a iOS 15+ e Android 10+, adapta-se aos temas definidos no dispositivo (claro/escuro) e é compatível com fontes dinâmicas e configurações de acessibilidade do sistema operacional.
 
-Garante que o sistema permaneça acessível e operacional na maior parte do tempo, permitindo que o usuário consulte suas informações financeiras sempre que necessário.
-- Tempo de disponibilidade (uptime): mínimo de 99,5%;
-- Backup automático: cópias de segurança diárias;
-- Retenção de dados: armazenamento dos backups por, no mínimo, 90 dias;
-- Modo offline: acesso a dados previamente carregados mesmo sem conexão com a internet.
+A **Privacidade** garante a proteção dos dados do usuário, assegurando que informações pessoais e financeiras sejam tratadas de forma segura, transparente e em conformidade com a LGPD. O sistema exige consentimento explícito para a coleta e uso das informações, permite a exportação dos dados a qualquer momento, oferece a opção de exclusão completa dos dados do usuário e não realiza compartilhamento com terceiros sem autorização.
 
-04 – Usabilidade
-
-Garante que o usuário consiga interagir com o sistema de forma simples, intuitiva e eficiente, independentemente do seu nível de conhecimento tecnológico.
-- Acessibilidade: interface desenvolvida conforme as diretrizes WCAG 2.1 nível AA;
-- Linguagem: textos simples, claros e motivadores;
-- Fluxo de navegação: principais ações realizáveis em no máximo 3 interações (toques ou cliques).
-
-05 – Compatibilidade
-
-Garante que o sistema funcione corretamente em diferentes dispositivos e ambientes tecnológicos, permitindo que o maior número possível de usuários tenha acesso à aplicação.
-- Sistemas operacionais: suporte a iOS 15+ e Android 10+;
-- Integração com o sistema: adaptação aos temas definidos no dispositivo (claro/escuro);
-- Acessibilidade do dispositivo: suporte a fontes dinâmicas e configurações de acessibilidade do sistema operacional.
-
-06 – Privacidade
-
-Garante a proteção dos dados do usuário, assegurando que informações pessoais e financeiras sejam tratadas de forma segura, transparente e em conformidade com a LGPD.
-- Consentimento de dados: autorização explícita para coleta e uso das informações;
-- Exportação de dados: possibilidade de exportar as informações a qualquer momento;
-- Exclusão de dados: opção de apagar completamente os dados do usuário;
-- Compartilhamento de dados: não compartilhamento com terceiros sem autorização.
-
-07 – Mensalidade
-
-Define o modelo de acesso aos recursos do sistema, disponibilizando funcionalidades conforme o plano escolhido pelo usuário.
-- Plano gratuito: acesso às funcionalidades essenciais;
-- Plano Plus: acesso a recursos avançados, como uso completo do assistente inteligente, histórico detalhado e relatórios mais completos;
-- Gerenciamento de assinatura: realizado por meio das plataformas App Store e Google Play.
+A **Mensalidade** define o modelo de acesso aos recursos do sistema, disponibilizando funcionalidades conforme o plano escolhido pelo usuário. O plano gratuito oferece acesso às funcionalidades essenciais, enquanto o plano Plus disponibiliza recursos avançados, como uso completo do assistente inteligente, histórico detalhado e relatórios mais completos, com o gerenciamento da assinatura realizado por meio das plataformas App Store e Google Play.
 
 ## Personas
 
 Personas representando os principais perfis de usuários do sistema.
 
-Persona 1 – Larissa Almeida
+**Larissa Almeida**, 32 anos, trabalha como assistente administrativa (CLT) e recebe cerca de R$ 4.000 por mês. Vive em contexto urbano, com rotina estável mas financeiramente apertada. Já acumulou R$ 40.000 em reserva, mas esse valor vem diminuindo aos poucos por gastos pequenos e recorrentes que passam despercebidos. Seu objetivo é juntar R$ 55.000 para dar entrada em um imóvel dentro de dois anos e financiar o restante a longo prazo. Entre suas dificuldades estão a sensação constante de que o dinheiro "desaparece", a falta de registro estruturado dos gastos, a mistura entre o dinheiro da reserva e o do dia a dia, e decisões financeiras baseadas em percepção e não em dados. Possui conhecimento tecnológico básico, com um controle financeiro mais reativo do que planejado. Precisa de clareza visual sobre para onde o dinheiro está indo, alertas quando os gastos saem do padrão, separação simples entre gasto, reserva e objetivo, e ajuda para transformar o plano da casa própria em algo realista.
 
-Larissa tem 32 anos, trabalha como assistente administrativa (CLT) e recebe cerca de R$ 4.000 por mês. Vive em contexto urbano, com rotina estável mas financeiramente apertada. Já acumulou R$ 40.000 em reserva, mas esse valor vem diminuindo aos poucos por gastos pequenos e recorrentes que passam despercebidos.
-* Idade: 32 anos;
-* Profissão: assistente administrativa (CLT);
-* Objetivos: juntar R$ 55.000 para dar entrada em um imóvel dentro de dois anos e financiar o restante a longo prazo;
-* Dificuldades: sensação constante de que o dinheiro "desaparece", não anota gastos de forma estruturada, mistura o dinheiro da reserva com o do dia a dia, decisões financeiras baseadas em percepção e não em dados;
-* Conhecimentos tecnológicos: básico, controle financeiro mais reativo do que planejado;
-* Necessidades: clareza visual sobre para onde o dinheiro está indo, alertas quando os gastos saem do padrão, separação simples entre gasto, reserva e objetivo, e ajuda para transformar o plano da casa própria em algo realista.
+**Lucas Ferreira**, 20 anos, cursa faculdade e concilia os estudos com um trabalho de meio período, recebendo cerca de R$ 1.600 por mês. Vive no limite do orçamento, sem reserva de emergência estruturada, e qualquer imprevisto já desestabiliza sua situação financeira. Seus objetivos são passar o mês sem aperto, evitar dívidas, começar a guardar dinheiro e conquistar mais independência financeira, com planos futuros de viajar, trocar de celular ou fazer intercâmbio. Enfrenta sensação constante de aperto financeiro, dificuldade em dizer "não" para gastos sociais, incerteza sobre quanto pode gastar e evita olhar para a própria situação financeira por ansiedade. Tem baixo conhecimento sobre organização financeira, mas está aberto a aprender de forma simples e prática. Precisa de um app simples e rápido de usar, com acompanhamento quase em tempo real do saldo disponível, alertas claros ao se aproximar do limite e funcionalidades diretas como "quanto ainda posso gastar hoje".
 
-Persona 2 – Lucas Ferreira
+**Rafael Martins**, 28 anos, trabalha como vendedor em uma loja de eletrônicos e recebe em média R$ 2.800 por mês, variando conforme comissões. Não possui reserva consistente e frequentemente entra em ciclos de "ganhar mais e gastar mais". Seus objetivos são quitar dívidas acumuladas no cartão de crédito, construir uma reserva de emergência e, no médio prazo, comprar uma moto. A renda variável dificulta o planejamento, tem dificuldade em controlar o uso do crédito, acumula parcelas e sente ansiedade pela falta de previsibilidade. Acompanha o saldo bancário de forma superficial, sem registrar gastos ou planejar o mês. Precisa de um app que se adapte à renda variável, com cálculo automático de quanto pode gastar com base no que recebeu, previsão de gastos futuros, controle de parcelas, alertas de risco financeiro e sugestões automáticas de quanto guardar em meses bons.
 
-Lucas tem 20 anos, cursa faculdade e concilia os estudos com um trabalho de meio período, recebendo cerca de R$ 1.600 por mês. Vive no limite do orçamento, sem reserva de emergência estruturada, e qualquer imprevisto já desestabiliza sua situação financeira.
-* Idade: 20 anos;
-* Profissão: estudante universitário e trabalhador de meio período;
-* Objetivos: passar o mês sem aperto, evitar dívidas, começar a guardar dinheiro e conquistar mais independência financeira; no futuro, viajar, trocar de celular ou fazer intercâmbio;
-* Dificuldades: sensação constante de aperto financeiro, dificuldade em dizer "não" para gastos sociais, não sabe exatamente quanto pode gastar, evita olhar para a própria situação financeira por ansiedade;
-* Conhecimentos tecnológicos: baixo conhecimento sobre organização financeira, mas aberto a aprender de forma simples e prática;
-* Necessidades: app simples e rápido de usar, acompanhamento quase em tempo real do saldo disponível, alertas claros ao se aproximar do limite, e funcionalidades diretas como "quanto ainda posso gastar hoje".
+**Camila Rocha**, 35 anos, é designer freelancer, com renda média de R$ 3.500 por mês, sem valor fixo garantido. Não possui separação clara entre dinheiro pessoal e profissional, o que gera confusão em seu controle financeiro. Seus objetivos são criar uma reserva de segurança que cubra pelo menos 6 meses de despesas e organizar melhor o fluxo de caixa para investir no próprio negócio, como cursos, equipamentos e marketing pessoal. Enfrenta falta de previsibilidade da renda, dificuldade em separar finanças pessoais das profissionais e um controle financeiro inconsistente, abandonando o registro rapidamente. Possui conhecimento básico sobre finanças, mas tem dificuldade em aplicá-lo na prática devido à instabilidade da renda. Precisa de um app que separe automaticamente finanças pessoais e profissionais, com projeção de renda, média mensal inteligente, planejamento com base em cenários e alertas ou recomendações para manter constância.
 
-Persona 3 – Rafael Martins
-
-Rafael tem 28 anos, trabalha como vendedor em uma loja de eletrônicos e recebe em média R$ 2.800 por mês, variando conforme comissões. Não possui reserva consistente e frequentemente entra em ciclos de "ganhar mais e gastar mais".
-* Idade: 28 anos;
-* Profissão: vendedor;
-* Objetivos: quitar dívidas acumuladas no cartão de crédito, construir uma reserva de emergência e, no médio prazo, comprar uma moto;
-* Dificuldades: renda variável dificulta o planejamento, dificuldade em controlar o uso do crédito, acúmulo de parcelas, ansiedade pela falta de previsibilidade;
-* Conhecimentos tecnológicos: acompanha o saldo bancário de forma superficial, sem registrar gastos ou planejar o mês;
-* Necessidades: app que se adapte à renda variável, cálculo automático de quanto pode gastar com base no que recebeu, previsão de gastos futuros, controle de parcelas, alertas de risco financeiro e sugestões automáticas de quanto guardar em meses bons.
-
-Persona 4 – Camila Rocha
-
-Camila tem 35 anos, é designer freelancer, com renda média de R$ 3.500 por mês, sem valor fixo garantido. Não possui separação clara entre dinheiro pessoal e profissional, o que gera confusão em seu controle financeiro.
-* Idade: 35 anos;
-* Profissão: designer freelancer;
-* Objetivos: criar uma reserva de segurança que cubra pelo menos 6 meses de despesas e organizar melhor o fluxo de caixa para investir no próprio negócio (cursos, equipamentos, marketing pessoal);
-* Dificuldades: falta de previsibilidade da renda, dificuldade em separar finanças pessoais das profissionais, controle financeiro inconsistente (abandona o registro rapidamente);
-* Conhecimentos tecnológicos: conhecimento básico sobre finanças, mas dificuldade em aplicar na prática devido à instabilidade da renda;
-* Necessidades: app que separe automaticamente finanças pessoais e profissionais, projeção de renda, média mensal inteligente, planejamento com base em cenários, e alertas/recomendações para manter constância.
-
-Persona 5 – Dona Neusa Carvalho
-
-Dona Neusa tem 61 anos, é aposentada e recebe um benefício mensal de R$ 1.900. Vive sozinha, com rotina simples, e grande parte da renda é destinada a despesas essenciais como alimentação, contas da casa e medicamentos.
-* Idade: 61 anos;
-* Profissão: aposentada;
-* Objetivos: manter independência financeira sem depender dos filhos, guardar um pequeno valor mensal para emergências de saúde, e ter mais tranquilidade ao lidar com dinheiro;
-* Dificuldades: orçamento extremamente apertado, pouca familiaridade com tecnologia e ferramentas digitais, controle financeiro feito de forma básica ("de cabeça");
-* Conhecimentos tecnológicos: baixa educação digital, pouca exposição a métodos modernos de organização financeira;
-* Necessidades: app extremamente simples, com interface clara e letras grandes, registro fácil de gastos, resumo mensal automático, alertas de contas a pagar e lembretes.
+**Dona Neusa Carvalho**, 61 anos, é aposentada e recebe um benefício mensal de R$ 1.900. Vive sozinha, com rotina simples, e grande parte da renda é destinada a despesas essenciais como alimentação, contas da casa e medicamentos. Seus objetivos são manter independência financeira sem depender dos filhos, guardar um pequeno valor mensal para emergências de saúde e ter mais tranquilidade ao lidar com dinheiro. Seu orçamento é extremamente apertado, tem pouca familiaridade com tecnologia e ferramentas digitais, e faz seu controle financeiro de forma básica, "de cabeça". Possui baixa educação digital e pouca exposição a métodos modernos de organização financeira. Precisa de um app extremamente simples, com interface clara e letras grandes, registro fácil de gastos, resumo mensal automático, alertas de contas a pagar e lembretes.
 
 ## Fluxo de Interação de Dados
 
