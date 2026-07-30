@@ -1,6 +1,6 @@
 # Prototipagem
 
-## Requisitos Funcionais
+* Requisitos Funcionais
 
 Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma plataforma de controle financeiro pessoal.
 
@@ -22,7 +22,7 @@ O **Cogito AI** é o assistente financeiro via chat que acessa os dados registra
 
 As **Notificações** mantêm o usuário informado sobre movimentações, orçamento, lançamentos recorrentes, metas, sugestões do Cogito AI e mensagens do sistema.
 
-## Requisitos Não Funcionais
+* Requisitos Não Funcionais
 
 As **Preferências do usuário** permitem personalizar o sistema conforme hábitos e necessidades: tema claro ou escuro, configurações de segurança, preferências de notificação, tamanho de fonte, idioma, moeda padrão e exportação de dados.
 
@@ -38,7 +38,7 @@ A **Privacidade** garante o tratamento seguro dos dados conforme a LGPD, com con
 
 A **Mensalidade** define o modelo de acesso: plano gratuito com funcionalidades essenciais e plano Plus com recursos avançados, como uso completo do assistente e relatórios mais completos, gerenciado via App Store e Google Play.
 
-## Personas
+* Personas
 
 Personas representando os principais perfis de usuários do sistema.
 
