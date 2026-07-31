@@ -16,7 +16,7 @@ Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma platafor
 
 * Os **Relatórios** trazem análises mais detalhadas que o dashboard, com resumo do período, gráfico de linha da evolução de despesas, gráfico circular por categoria, lista de categorias com percentuais e ranking de gastos.
 
-* O **Cogito AI** é o assistente financeiro via chat que acessa os dados registrados para identificar padrões, sugerir metas e orçamentos personalizados e apoiar o planejamento financeiro do usuário.
+* O **CONRADO (AI)** é o assistente financeiro via chat que acessa os dados registrados para identificar padrões, sugerir metas e orçamentos personalizados e apoiar o planejamento financeiro do usuário.
 
 * As **Notificações** mantêm o usuário informado sobre movimentações, orçamento, lançamentos recorrentes, metas, sugestões do Cogito AI e mensagens do sistema.
 
@@ -24,7 +24,7 @@ Esta seção lista tudo o que o sistema deverá fazer. O sistema é uma platafor
 
 * As **Preferências do usuário** permitem personalizar o sistema conforme hábitos e necessidades: tema claro ou escuro, configurações de segurança, preferências de notificação, tamanho de fonte, idioma, moeda padrão e exportação de dados.
 
-* O **Desempenho** garante respostas rápidas: inicialização em até 2 segundos, navegação em até 1 segundo, sincronização bancária em até 10 segundos e resposta do Cogito AI em até 3 segundos.
+* O **Desempenho** garante respostas rápidas: inicialização em até 2 segundos, navegação em até 1 segundo, sincronização bancária em até 10 segundos e resposta do CONRADO em até 3 segundos.
 
 * A **Disponibilidade** garante acesso constante, com uptime mínimo de 99,5%, backup automático diário, retenção de dados por no mínimo 90 dias e modo offline para dados já carregados.
 
