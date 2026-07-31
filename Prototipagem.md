@@ -52,6 +52,48 @@ Personas representando os principais perfis de usuários do sistema.
 
 ## Fluxo de Interação de Dados
 
+
+<img width="1166" height="857" alt="COGITO_FluxoInteração jpg" src="https://github.com/user-attachments/assets/ecea5563-02b4-41c1-abe2-52ed0c60741e" />
+
+
+O fluxo a cima representa a navegação e a interação de dados do C.O.G.I.T.O, desde o acesso do usuário até as principais seções do sistema. As telas foram categorizadas por cor conforme a legenda do diagrama: Fluxo de Entrada (lilás), Tela Principal (amarelo), Seções (vermelho), Telas Secundárias (azul-claro), Modais (roxo) e Navegação Principal (laranja).
+
+
+Fluxo de entrada
+
+O acesso ao sistema começa pelo bloco de autenticação, formado por três telas interligadas: Cadastro, Login e Recuperação de senha. Essas telas se comunicam entre si (o usuário pode ir do Login para o Cadastro, para a Recuperação de senha, e voltar), até que o Login seja concluído com sucesso, levando o usuário à tela Início.
+
+
+Tela principal (Início)
+
+A tela Início funciona como o hub central do sistema. A partir dela, o usuário pode:
+* Acessar os modais de Novo Lançamento e Notificações diretamente;
+* Navegar para as telas secundárias de Análise de Gastos, Rendas, Contas, Planos e Assinaturas e Metas Financeiras;
+* Seguir para o bloco "Conectados pela Navbar", que centraliza o acesso às três áreas de navegação principal do app: Finanças, CONRADO e Perfil.
+
+
+Navegação principal: Finanças
+
+A partir de Finanças (área de navegação principal), o usuário acessa duas telas secundárias: Extrato e Orçamento. A tela de Orçamento, por sua vez, dá acesso ao modal de Novo Orçamento, onde o usuário cria um novo orçamento.
+
+
+Navegação principal: CONRADO
+
+O CONRADO é acessado diretamente a partir do bloco de navegação principal, funcionando como uma área isolada do sistema (o assistente inteligente de IA).
+
+
+Navegação principal: Perfil
+
+O Perfil concentra o maior número de conexões do fluxo, sendo o ponto de acesso às seções de Transações e Relatórios, além das telas secundárias de Modo Freelancer, Vincular Contas, Privacidade e Configurações, e das seções críticas Excluir Conta e Sair da Conta.
+* A partir de Vincular Contas, o usuário é levado ao modal de Nova Conta Bancária, para conectar uma conta ao sistema (via Open Finance);
+* Acima do Perfil, há um conjunto de seções (Visão Geral, Cliente e Separação) que levam ao modal de Novo Cliente — voltado ao contexto de usuários com o Modo Freelancer ativado, permitindo separar clientes/projetos dentro da gestão financeira;
+* A ação de Sair da Conta fecha o ciclo do fluxo, retornando o usuário à tela de Login, reiniciando o processo de autenticação.
+
+
+Resumo do percurso
+
+Em síntese, o fluxo segue a lógica: Autenticação (Cadastro/Login/Recuperação) → Início (hub central) → Navegação Principal (Finanças, CONRADO ou Perfil) → Telas Secundárias e Seções específicas de cada área → Modais para ações de criação (Novo Lançamento, Novo Orçamento, Nova Conta Bancária, Novo Cliente) → possibilidade de retorno ao Login via Sair da Conta, fechando o ciclo de navegação.
+
 ## Heurísticas de Nielsen
 
 Análise heurística do protótipo C.O.G.I.T.O 2.0, aplicativo mobile de assistente financeiro inteligente. Foram avaliadas 19 telas do protótipo (Login, Home/Dashboard, Extrato, Orçamentos, Análise de Gastos, CONRADO/assistente, Perfil, Notificações e os modais de Novo Lançamento e Novo Orçamento), com base nas 10 Heurísticas de Usabilidade de Jakob Nielsen.
@@ -133,47 +175,6 @@ Conclusão
 O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com fluxo principal (Home → Extrato → Orçamentos → Análise → CONRADO) logicamente organizado e identidade visual consistente. O app atende com qualidade às heurísticas de Correspondência com o Mundo Real e Reconhecimento em vez de Memorização. Os pontos críticos estão concentrados em Prevenção de Erros e Recuperação diante de Erros — falhas relevantes para um app que lida com dados financeiros sensíveis. Recomenda-se, após as correções prioritárias, um teste de usabilidade com 5 a 8 usuários reais do perfil-alvo para validar as melhorias.
 
 ## Protótipo
-
-<img width="1166" height="857" alt="COGITO_FluxoInteração jpg" src="https://github.com/user-attachments/assets/ecea5563-02b4-41c1-abe2-52ed0c60741e" />
-
-
-O fluxo a cima representa a navegação e a interação de dados do C.O.G.I.T.O, desde o acesso do usuário até as principais seções do sistema. As telas foram categorizadas por cor conforme a legenda do diagrama: Fluxo de Entrada (lilás), Tela Principal (amarelo), Seções (vermelho), Telas Secundárias (azul-claro), Modais (roxo) e Navegação Principal (laranja).
-
-
-Fluxo de entrada
-
-O acesso ao sistema começa pelo bloco de autenticação, formado por três telas interligadas: Cadastro, Login e Recuperação de senha. Essas telas se comunicam entre si (o usuário pode ir do Login para o Cadastro, para a Recuperação de senha, e voltar), até que o Login seja concluído com sucesso, levando o usuário à tela Início.
-
-
-Tela principal (Início)
-
-A tela Início funciona como o hub central do sistema. A partir dela, o usuário pode:
-* Acessar os modais de Novo Lançamento e Notificações diretamente;
-* Navegar para as telas secundárias de Análise de Gastos, Rendas, Contas, Planos e Assinaturas e Metas Financeiras;
-* Seguir para o bloco "Conectados pela Navbar", que centraliza o acesso às três áreas de navegação principal do app: Finanças, CONRADO e Perfil.
-
-
-Navegação principal: Finanças
-
-A partir de Finanças (área de navegação principal), o usuário acessa duas telas secundárias: Extrato e Orçamento. A tela de Orçamento, por sua vez, dá acesso ao modal de Novo Orçamento, onde o usuário cria um novo orçamento.
-
-
-Navegação principal: CONRADO
-
-O CONRADO é acessado diretamente a partir do bloco de navegação principal, funcionando como uma área isolada do sistema (o assistente inteligente de IA).
-
-
-Navegação principal: Perfil
-
-O Perfil concentra o maior número de conexões do fluxo, sendo o ponto de acesso às seções de Transações e Relatórios, além das telas secundárias de Modo Freelancer, Vincular Contas, Privacidade e Configurações, e das seções críticas Excluir Conta e Sair da Conta.
-* A partir de Vincular Contas, o usuário é levado ao modal de Nova Conta Bancária, para conectar uma conta ao sistema (via Open Finance);
-* Acima do Perfil, há um conjunto de seções (Visão Geral, Cliente e Separação) que levam ao modal de Novo Cliente — voltado ao contexto de usuários com o Modo Freelancer ativado, permitindo separar clientes/projetos dentro da gestão financeira;
-* A ação de Sair da Conta fecha o ciclo do fluxo, retornando o usuário à tela de Login, reiniciando o processo de autenticação.
-
-
-Resumo do percurso
-
-Em síntese, o fluxo segue a lógica: Autenticação (Cadastro/Login/Recuperação) → Início (hub central) → Navegação Principal (Finanças, CONRADO ou Perfil) → Telas Secundárias e Seções específicas de cada área → Modais para ações de criação (Novo Lançamento, Novo Orçamento, Nova Conta Bancária, Novo Cliente) → possibilidade de retorno ao Login via Sair da Conta, fechando o ciclo de navegação.
 
 
 ## UI / UX
