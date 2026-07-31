@@ -135,3 +135,46 @@ O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com 
 ## Protótipo
 
 ## UI / UX
+
+Teste de usabilidade
+
+Foi aplicado um formulário de avaliação com 4 testadores, no qual cada funcionalidade recebeu uma nota de dificuldade (0 a 10) — quanto maior a nota, maior a dificuldade percebida pelo usuário.
+* Primeiro Acesso: 100% das respostas em nota 0 (nenhuma dificuldade);
+* Configuração inicial da conta: 100% das respostas em nota 0;
+* Login Recorrente: 100% das respostas em nota 0;
+* Configuração de Orçamentos: 50% nota 0 e 50% nota 1 — maior percepção de dificuldade entre os itens avaliados;
+* Registro de Lançamentos (uso diário): 50% nota 0, 25% nota 1 e 25% nota 3;
+* Acompanhamento Financeiro: 50% nota 1, 25% nota 2 e 25% nota 3;
+* Análise de Gastos: 75% nota 0 e 25% nota 1;
+* Gestão de Orçamentos: 100% das respostas em nota 0;
+* Uso do CONRADO (assistente IA): 75% nota 0 e 25% nota 1;
+* Gestão de Perfil e Configurações: 50% nota 0 e 50% nota 1;
+* Ações Destrutivas (com confirmação obrigatória): 75% nota 0 e 25% nota 1;
+* Recuperação de Acesso: 50% nota 0 e 50% nota 1.
+
+Depoimentos dos testadores
+* Testador 1: relatou ser "muito bom, fácil e interativo";
+* Testador 2: considerou boas as funcionalidades, mas apontou leve confusão em algumas ações;
+* Testador 3: destacou fácil acesso, navegação satisfatória e boa acessibilidade, especialmente útil para pessoas com dificuldade de estabilização financeira;
+* Testador 4: considerou o protótipo bom e intuitivo, sem dificuldades durante o teste.
+
+Conclusão do teste de usabilidade
+
+A maioria das respostas se concentrou entre as notas 0 e 1, indicando que a interface foi considerada intuitiva, acessível e de fácil compreensão. Os comentários qualitativos reforçam essa percepção, destacando facilidade de navegação, interatividade e utilidade do app para o controle financeiro. Devido ao número reduzido de participantes (4 testadores), recomenda-se ampliar a amostra em testes futuros para validar e aumentar a confiabilidade dos resultados.
+
+
+Identidade visual e paleta de cores
+
+O aplicativo utiliza uma paleta baseada em laranja e azul-marinho (navy), com os botões primários sempre em laranja (#E8820C) e texto branco, mantendo o padrão visual em todo o app. Cards possuem radius consistente e tipografia hierárquica bem definida.
+
+Tipografia
+
+!!!!!!!!!!!HAVER!!!!!!!!!!!!!!!
+
+Acessibilidade
+
+O app oferece opções de personalização de acessibilidade na tela de Perfil, incluindo alternância entre modo claro e escuro, e ajuste de tamanho da fonte.
+
+Experiência do usuário (UX)
+
+O teste de usabilidade com 4 testadores mostrou boa aceitação geral, com a maioria das funcionalidades avaliadas entre as notas 0 e 1 de dificuldade (numa escala de 0 a 10), reforçando que a interface é intuitiva e acessível. O item com maior percepção de dificuldade foi a Configuração de Orçamentos.
