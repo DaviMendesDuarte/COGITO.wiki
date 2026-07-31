@@ -176,7 +176,6 @@ O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com 
 
 ## Protótipo
 
-> Link do Figma: https://www.figma.com/make/JvtDo3mRwR5MIsaS6lJoyb/COGITO---Prot%C3%B3tipo-3.0
 
 01 – Login
 
