@@ -176,6 +176,215 @@ O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com 
 
 ## Protótipo
 
+## Protótipo
+
+> Link do Figma: https://www.figma.com/make/JvtDo3mRwR5MIsaS6lJoyb/COGITO---Prot%C3%B3tipo-3.0
+
+01 – Login
+
+Tela de entrada do sistema, permitindo que o usuário se autentique para acessar suas informações financeiras.
+* Objetivo: autenticar o usuário no sistema;
+* Funcionalidades: login por e-mail e senha, opção "Esqueci minha senha", login social via Google, atalho para Cadastro;
+* Componentes utilizados: logo e nome do app (COGITO) com slogan "Seu assistente financeiro inteligente", campos de e-mail e senha (com ícones e opção de mostrar/ocultar senha), botão primário "Entrar", divisor "ou", botão secundário "Continuar com Google", texto de apoio "Não tem uma conta? Cadastre-se", banner "Powered by IA — Categorização automática e insights inteligentes";
+* Fluxo de navegação: primeira tela do fluxo de entrada; leva à Recuperação de senha, ao Cadastro ou, após login bem-sucedido, à tela Início;
+* Decisões de design: fundo em azul-marinho na parte superior (identidade visual) contrastando com o card branco arredondado do formulário; botão principal em laranja (cor de destaque da marca) para reforçar a ação primária da tela; reforço da proposta de valor do app (IA) já na tela de login.
+
+02 – Cadastro
+
+Tela de criação de conta para novos usuários do sistema.
+* Objetivo: coletar os dados essenciais para registrar um novo usuário na plataforma;
+* Funcionalidades: preencher dados pessoais, definir senha, selecionar tipo de renda, aceitar termos de uso e política de privacidade, criar conta, cadastrar-se via Google;
+* Componentes utilizados: logo e nome do app (COGITO) com chamada "Comece sua jornada financeira", campos de Nome completo, E-mail, Telefone (opcional), Idade (opcional) e Senha (com indicação de mínimo de caracteres e opção de mostrar/ocultar), campo de Confirmar senha, seleção de "Tipo de Renda" (Renda Fixa / Renda Variável, com destaque visual da opção selecionada), checkbox de aceite dos Termos de Uso e Política de Privacidade (com links), botão primário "Criar conta", divisor "ou", botão secundário "Continuar com Google", link "Já tem uma conta? Entrar";
+* Fluxo de navegação: acessada a partir do link "Cadastre-se" na tela de Login; ao concluir o cadastro, o fluxo segue para a tela Início; o link "Entrar" retorna à tela de Login;
+* Decisões de design: mesma identidade visual da tela de Login (fundo navy no topo, card branco arredondado), mantendo consistência entre as telas de autenticação; apenas Nome, E-mail e Senha são obrigatórios, enquanto Telefone e Idade são opcionais, reduzindo a fricção no cadastro; campo de Tipo de Renda já solicitado no cadastro, antecipando a personalização das recomendações do CONRADO desde o início do uso.
+
+03 – Início (Home/Dashboard)
+
+Tela principal do sistema, exibida logo após o login, reunindo uma visão geral das finanças do usuário.
+* Objetivo: apresentar de forma rápida e visual a situação financeira atual do usuário;
+* Funcionalidades: visualizar saldo total consolidado (com opção de ocultar/exibir via ícone de olho), navegar entre contas (carrossel), acessar insight gerado por IA com atalho direto para o CONRADO, acessar Planos Premium, acessar o Modo Freelancer, acesso rápido a Análise/Orçamentos/Contas, visualizar progresso das Metas Financeiras, visualizar transações recentes, adicionar novo lançamento (botão flutuante);
+* Componentes utilizados: header com logo, nome do app e ícone de notificações (com badge de não lidas), card de saldo total, card de insight da IA, banner de Plano Premium, card de Modo Freelancer, grid de "Acesso Rápido" (ícone + label), cards de progresso das metas (com barra de progresso e valores), lista de transações recentes (ícone de categoria, badge "IA" para categorização automática, valor colorido por tipo), botão flutuante (FAB) de adicionar, tab bar inferior fixa (Extrato, Orçamentos, Início, CONRADO, Perfil);
+* Fluxo de navegação: acessada após o Login; dá acesso à navegação principal (Extrato, Orçamentos, CONRADO, Perfil), ao modal de Novo Lançamento (via FAB), às Notificações (via sino) e às demais telas secundárias via "Acesso Rápido" e cards da tela;
+* Decisões de design: hierarquia visual clara, com o saldo em destaque no topo em card escuro (navy); uso de badges "IA" nas transações categorizadas automaticamente para reforçar a proposta de assistente inteligente; cores semânticas para valores (verde para receita, vermelho para despesa).
+
+04 – Extrato
+
+Tela de consulta detalhada das movimentações financeiras, dividida em duas abas: Transações e Relatórios.
+
+Aba Transações:
+* Objetivo: permitir consulta e busca detalhada de todas as transações registradas;
+* Funcionalidades: buscar transação por texto, filtrar por categoria, alternar entre visualização em cards ou lista, exportar dados (Excel), navegar para Orçamentos/Metas/Análise;
+* Componentes utilizados: cards de resumo (Receitas em verde, Despesas em vermelho), campo de busca, dropdown de categoria, botões de atalho coloridos (Orçamentos, Metas, Exportar, Análise), toggle de visualização (grid/lista), lista de transações com ícone, categoria, data, badge "IA" e valor;
+
+Aba Relatórios:
+* Objetivo: apresentar análises visuais consolidadas do período selecionado;
+* Funcionalidades: selecionar período (dropdown de mês/ano), visualizar balanço do período, visualizar distribuição de despesas por categoria e comparativo mensal;
+* Componentes utilizados: seletor de período, card de balanço (Receitas, Despesas, Saldo), gráfico de rosca (donut) de despesas por categoria com legenda percentual, gráfico de barras comparativo mensal;
+
+* Fluxo de navegação: acessada a partir da tab bar inferior (ícone Extrato) ou de "Análise" na Home; a aba Relatórios é alcançada pelo toggle "Transações/Relatórios" dentro da própria tela;
+* Decisões de design: separação clara entre dado bruto (Transações) e dado analisado (Relatórios) na mesma tela via abas, evitando duplicar telas; uso de cores consistentes por categoria entre o gráfico de rosca e a legenda.
+
+05 – Orçamentos
+
+Tela de controle de gastos por categoria, com definição de limites mensais.
+* Objetivo: permitir ao usuário definir e acompanhar limites de gastos por categoria;
+* Funcionalidades: visualizar orçamento total consolidado, criar novo orçamento, editar orçamento existente, exportar dados;
+* Componentes utilizados: card de orçamento total (limite mensal, gasto, restante, percentual usado, barra de progresso), lista de cards por categoria (ícone, valor gasto/limite, barra de progresso colorida, ícone de editar, status textual — "Crítico", "Atenção", "Seguro");
+* Fluxo de navegação: acessada pela tab bar inferior ou pelo botão "Orçamentos" no Extrato; o botão "+ Novo" leva ao modal de Novo Orçamento;
+* Decisões de design: sistema de cores semânticas nas barras de progresso e status (vermelho/"Crítico" acima de ~75% de uso, amarelo/"Atenção" em uso intermediário, verde/"Seguro" para uso baixo), permitindo leitura rápida da situação de cada categoria sem precisar interpretar números.
+
+06 – CONRADO (Assistente Financeiro IA)
+
+Tela do assistente inteligente do sistema, que interpreta os dados financeiros do usuário e oferece insights e sugestões.
+* Objetivo: oferecer suporte inteligente e conversacional para interpretação das finanças do usuário;
+* Funcionalidades: visualizar dicas rotativas, visualizar insights automáticos (alertas, elogios por economia, metas atingíveis), acessar ações rápidas pré-definidas (Analisar meus gastos, Dicas de economia, Revisar orçamentos, Projeção futura), enviar pergunta livre por texto;
+* Componentes utilizados: header com avatar, nome, indicador "Online", balão de fala com dica e botão "Outra dica", cards de insight com ícone e cor semântica (atenção em amarelo, positivo em verde, oportunidade em azul), grid de ações rápidas (ícone + label), campo de texto com botão de enviar;
+* Fluxo de navegação: acessada pela tab bar inferior ou pelo atalho "Falar com CONRADO" na Home;
+* Decisões de design: identidade visual própria para o assistente (coroa como símbolo, indicador de status "Online" para reforçar sensação de assistente ativo), uso de cores semânticas nos cards de insight para comunicar o tom da mensagem (alerta, elogio, oportunidade) rapidamente.
+
+07 – Modal: Novo Lançamento
+
+Formulário para registro manual de uma movimentação financeira.
+* Objetivo: permitir o registro rápido de uma receita, despesa ou transferência;
+* Funcionalidades: informar valor, descrição, data e categoria do lançamento;
+* Componentes utilizados: campo numérico de valor (com prefixo R$), campo de descrição com placeholder de exemplo, seletor de data (com valor padrão "Hoje"), grid de seleção de categoria (ícone + label, com destaque visual da opção selecionada), botões "Cancelar" e "Continuar";
+* Fluxo de navegação: acionado via botão flutuante (FAB) na Home; ao continuar, prossegue no fluxo de lançamento; "Cancelar" ou "X" fecham o modal sem salvar;
+* Decisões de design: apresentado como modal (sobreposição) em vez de tela cheia, mantendo o contexto da tela anterior; grid de categorias com ícones ilustrativos para reconhecimento rápido, reduzindo a necessidade de leitura de texto.
+
+08 – Perfil
+
+Tela de gerenciamento de dados pessoais, plano, preferências e configurações da conta.
+* Objetivo: centralizar as informações da conta e as opções de configuração do usuário;
+* Funcionalidades: visualizar dados pessoais, fazer upgrade de plano, ativar modo escuro, ajustar tamanho da fonte, ativar/desativar notificações push, definir tipo de renda (fixa ou variável), acessar contas vinculadas, acessar privacidade, acessar ajuda e suporte, excluir conta, sair da conta;
+* Componentes utilizados: header com botão de editar, card de identificação (avatar, nome, e-mail, telefone), card de "Planos e Assinatura" com botão de upgrade, bloco de "Configurações" (toggle de modo escuro, seletor de tamanho de fonte em três opções, toggle de notificações), seletor de "Tipo de Renda" (dois cards clicáveis), lista de "Configurações Avançadas" (Minhas Contas, Vincular Contas, Privacidade, Ajuda & Suporte, cada uma com ícone, label, descrição e seta), bloco "Zona de Perigo" (Excluir Conta e Sair da Conta, com aviso "Esta ação não pode ser desfeita"), rodapé com versão do app;
+* Fluxo de navegação: acessada pela tab bar inferior; "Sair da Conta" retorna o usuário à tela de Login; os itens da lista levam às respectivas telas secundárias (Vincular Contas, Privacidade, etc.);
+* Decisões de design: separação visual clara da "Zona de Perigo" com borda e texto em vermelho, sinalizando risco antes de ações destrutivas (excluir conta); opções de acessibilidade (fonte, modo escuro) agrupadas e de fácil acesso, próximas ao topo da tela.
+
+09 – Notificações
+
+Central de alertas e avisos do sistema.
+* Objetivo: manter o usuário informado sobre eventos relevantes relacionados às suas finanças;
+* Funcionalidades: visualizar notificações separadas por "Hoje" e "Anteriores", marcar todas como lidas;
+* Componentes utilizados: banner de resumo ("X notificações novas"), botão "Marcar todas", cards de notificação com ícone, título, descrição, indicador de não lida (bolinha) e tempo relativo ("2h atrás", "1 dia");
+* Fluxo de navegação: acessada pelo ícone de sino na Home; retorna à Home pela seta de voltar;
+* Decisões de design: uso de cor na borda lateral esquerda de cada card para indicar o tipo de notificação (alerta em laranja/vermelho, positivo em verde, informativo em azul), permitindo leitura rápida do tom da notificação antes mesmo de ler o texto.
+
+10 – Planejamento – Renda Variável (Modo Freelancer)
+
+Tela voltada a usuários com renda variável, com projeções e recomendações automáticas de orçamento.
+* Objetivo: auxiliar usuários com renda instável (freelancers/autônomos) a planejar seus gastos com base no histórico de ganhos;
+* Funcionalidades: visualizar média de renda dos últimos meses, visualizar evolução da renda ao longo do tempo, visualizar orçamento recomendado por categoria, acessar dicas específicas para renda variável;
+* Componentes utilizados: card de destaque "Mês Bom Detectado!" com recomendação de quanto guardar, card de "Média de Renda" (com valores de menor e maior renda do período), gráfico de linha de "Evolução da Renda" com linha de média tracejada, bloco de "Orçamento Recomendado" com barras de progresso por categoria (Despesas Fixas, Fundo de Emergência, Poupança/Investimentos), seção de dicas;
+* Fluxo de navegação: acessada pelo botão "Acessar Planejamento" no card "Modo Freelancer" da Home;
+* Decisões de design: uso de insight automático em destaque (card verde) logo no topo para dar valor imediato ao usuário; recomendação de orçamento já pré-calculada nas proporções 70/15/15 (fixo/emergência/investimento), reduzindo a necessidade de planejamento manual.
+
+11 – Planos e Assinatura
+
+Tela de comparação e upgrade de plano do sistema.
+* Objetivo: apresentar os planos disponíveis e permitir upgrade do usuário;
+* Funcionalidades: visualizar plano atual, comparar recursos entre planos (Gratuito e Pro), realizar upgrade;
+* Componentes utilizados: banner de destaque com ícone de coroa e chamada "Desbloqueie todo o potencial do COGITO", card de "Plano Atual", cards de plano (Gratuito e Pro) com preço, selo "POPULAR" no plano Pro, lista de recursos com ícone de check, botão de ação por plano;
+* Fluxo de navegação: acessada a partir da tela de Perfil (card "Planos e Assinatura") ou do banner "Plano Premium" na Home;
+* Decisões de design: destaque visual (borda azul e selo "POPULAR") no plano pago para direcionar a atenção do usuário; comparação lado a lado dos recursos para facilitar a decisão de upgrade.
+
+12 – Análise de Gastos
+
+Tela dedicada à visualização detalhada da distribuição de despesas por categoria.
+* Objetivo: apresentar uma análise visual aprofundada dos gastos do usuário no período;
+* Funcionalidades: visualizar distribuição percentual de gastos por categoria, consultar detalhamento de valores por categoria com variação em relação ao período anterior;
+* Componentes utilizados: gráfico de pizza colorido por categoria (com percentuais), lista de "Detalhamento por Categoria" com ícone, valor, barra de progresso e indicador de variação (seta e percentual, em vermelho para aumento e verde para redução de gasto);
+* Fluxo de navegação: acessada pelo atalho "Análise" no "Acesso Rápido" da Home ou pelo botão "Análise" no Extrato;
+* Decisões de design: uso de setas e cores (vermelho/verde) para indicar rapidamente se o gasto da categoria aumentou ou diminuiu em relação ao período anterior, complementando o gráfico de pizza com contexto de tendência.
+
+13 – Metas Financeiras
+
+Tela de definição e acompanhamento de objetivos financeiros de médio/longo prazo.
+* Objetivo: permitir ao usuário criar, acompanhar e gerenciar metas financeiras;
+* Funcionalidades: criar nova meta, adicionar valor a uma meta existente, editar ou excluir meta, filtrar entre metas concluídas e em andamento, receber dica inteligente de quanto guardar por mês;
+* Componentes utilizados: botão "+ Nova", cards de meta (ícone, nome, prazo, barra de progresso, valor atual/valor objetivo, percentual), botão "+ Adicionar" por meta, ícones de editar e excluir, card de "Dica Inteligente" (recomendação calculada), abas de filtro "Concluídas" / "Em andamento";
+* Fluxo de navegação: acessada pelo atalho no Extrato ("Metas") ou por outras entradas do sistema; o botão "+ Nova" leva à criação de meta;
+* Decisões de design: card de dica inteligente com cálculo automático (ex: "economizar R$ 542/mês"), reforçando o papel do sistema como assistente ativo e não apenas repositório de dados.
+
+14 – Minhas Contas
+
+Tela de visão consolidada das contas bancárias e cartões vinculados ao sistema.
+* Objetivo: apresentar o panorama patrimonial do usuário a partir das contas conectadas;
+* Funcionalidades: visualizar patrimônio total, visualizar dívidas totais, consultar saldo individual de cada conta/cartão, sincronizar dados manualmente, adicionar nova conta;
+* Componentes utilizados: cards de resumo (Patrimônio, Dívidas), seção "Contas Bancárias" com cards individuais (nome, saldo, horário da última atualização, ícone de sincronização), seção "Cartões de Crédito" com card de fatura (valor negativo em vermelho), aviso de segurança sobre criptografia;
+* Fluxo de navegação: acessada pelo atalho "Contas" no "Acesso Rápido" da Home; o botão "+ Adicionar" leva ao modal de Adicionar Conta Bancária;
+* Decisões de design: separação visual clara entre "Contas Bancárias" (saldo positivo, cor navy) e "Cartões de Crédito" (saldo devedor destacado em vermelho), evitando que o usuário confunda patrimônio disponível com dívida; mensagem de segurança reforçando confiança na sincronização bancária (Open Finance).
+
+15 – Modal: Novo Orçamento
+
+Formulário para criação de um orçamento por categoria.
+* Objetivo: permitir a criação de um limite de gasto mensal para uma categoria específica;
+* Funcionalidades: selecionar categoria, definir limite mensal, salvar orçamento;
+* Componentes utilizados: grid de seleção de categoria (ícone + label), campo numérico de limite mensal (prefixo R$), texto informativo sobre alerta automático em 75% do orçamento, botões "Cancelar" e "Salvar Orçamento";
+* Fluxo de navegação: acionado pelo botão "+ Novo" na tela de Orçamentos; "Cancelar" ou "X" fecham o modal sem salvar;
+* Decisões de design: aviso informativo integrado ao próprio formulário (não apenas depois de criado), antecipando ao usuário como funciona o sistema de alerta antes mesmo de ele salvar o orçamento — reforço de prevenção de erros e transparência.
+
+16 – Modo Freelancer: Visão Geral
+
+Aba inicial do Modo Freelancer, com panorama da atividade profissional do usuário.
+* Objetivo: apresentar uma visão consolidada da atividade profissional (clientes e despesas) de usuários com o Modo Freelancer ativado;
+* Funcionalidades: visualizar número de clientes ativos e projetos, visualizar distribuição de receita por cliente, consultar despesas profissionais por categoria;
+* Componentes utilizados: selo "PREMIUM", abas internas (Visão Geral / Clientes / Separação), cards de indicadores (Clientes Ativos, Projetos), gráfico de pizza "Receita por Cliente", lista "Despesas Profissionais" por categoria;
+* Fluxo de navegação: acessada pelo card "Modo Freelancer" na Home; navega internamente para as abas Clientes e Separação;
+* Decisões de design: selo "PREMIUM" em destaque no topo, reforçando que a funcionalidade faz parte do plano pago; separação clara entre visão consolidada (Visão Geral), gestão individual (Clientes) e controle contábil (Separação) por meio de abas, evitando sobrecarregar uma única tela.
+
+17 – Modo Freelancer: Clientes
+
+Aba de gestão individual dos clientes do usuário freelancer.
+* Objetivo: permitir o acompanhamento financeiro por cliente/projeto;
+* Funcionalidades: adicionar novo cliente, consultar total faturado por cliente e quantidade de projetos;
+* Componentes utilizados: botão "+ Adicionar Novo Cliente", cards de cliente (ícone, nome, quantidade de projetos, valor total faturado, barra de progresso);
+* Fluxo de navegação: acessada pela aba "Clientes" dentro do Modo Freelancer; o botão "+ Adicionar Novo Cliente" leva à criação de um novo cliente;
+* Decisões de design: uso de ícones diferentes por tipo de cliente (empresa, startup, pessoa física, agência) para reconhecimento visual rápido dentro da lista.
+
+18 – Modo Freelancer: Separação
+
+Aba de separação automática entre finanças pessoais e profissionais.
+* Objetivo: evitar a mistura entre dinheiro pessoal e profissional, facilitando o controle financeiro e a declaração de impostos;
+* Funcionalidades: visualizar total de receitas profissionais e despesas pessoais, consultar transações recentes já categorizadas automaticamente como pessoal ou profissional;
+* Componentes utilizados: cards de resumo "Profissional" e "Pessoal" (cores azul e roxo, respectivamente), lista de "Transações Recentes" com identificação de origem (ícone de maleta para profissional, ícone de pessoa para pessoal), card informativo "Separação Automática";
+* Fluxo de navegação: acessada pela aba "Separação" dentro do Modo Freelancer;
+* Decisões de design: uso de cores distintas (azul para profissional, roxo para pessoal) consistentes em toda a tela para reforçar a separação visualmente, além da separação textual/categórica.
+
+19 – Vincular Contas
+
+Tela de gerenciamento das conexões bancárias via Open Finance.
+* Objetivo: permitir a vinculação e o gerenciamento de contas bancárias externas;
+* Funcionalidades: visualizar contas já vinculadas, remover conta vinculada, adicionar nova conta a partir de bancos populares pré-listados;
+* Componentes utilizados: aviso de "Sincronização Segura", lista de "Contas Vinculadas" (ícone do banco, tipo de conta, dígitos finais, ícone de excluir), grid de "Bancos Populares" (ícone + nome do banco) para vinculação rápida, botão "+ Nova";
+* Fluxo de navegação: acessada a partir de "Vincular Contas" no Perfil; leva ao modal de "Adicionar Conta Bancária";
+* Decisões de design: grid de bancos populares com ícones/cores reconhecíveis da marca de cada banco, reduzindo a fricção do processo de vinculação; mensagem de segurança logo no topo para gerar confiança antes de qualquer ação sensível.
+
+20 – Modal: Adicionar Conta Bancária
+
+Formulário para vinculação manual de uma conta bancária.
+* Objetivo: coletar os dados necessários para vincular uma nova conta bancária ao sistema;
+* Funcionalidades: informar nome do banco, tipo de conta, últimos 4 dígitos e tipo de renda associada à conta;
+* Componentes utilizados: campos de texto (Nome do Banco, Últimos 4 Dígitos), dropdown (Tipo de Conta), seleção de Tipo de Renda (Renda Fixa / Renda Variável, com destaque visual da opção selecionada), botões "Cancelar" e "Adicionar";
+* Fluxo de navegação: acionado pelo botão "+ Nova" na tela de Vincular Contas; "Cancelar" ou "X" fecham o modal sem salvar;
+* Decisões de design: apenas os últimos 4 dígitos da conta são solicitados (não o número completo), reforçando privacidade e segurança dos dados bancários mesmo no cadastro manual.
+
+21 – Privacidade
+
+Tela informativa sobre o tratamento de dados do usuário pelo sistema.
+* Objetivo: comunicar de forma transparente como os dados do usuário são coletados, usados e protegidos;
+* Funcionalidades: consultar informações sobre monitoramento de segurança, uso de dados pela IA, compromissos de privacidade da empresa, contato com a equipe de privacidade;
+* Componentes utilizados: card "Monitoramento Contínuo", bloco "Como Usamos Seus Dados" (lista com tópicos: Categorização Inteligente, Insights Personalizados, Alertas Proativos), card "Nosso Compromisso" (lista de compromissos com ícones de check, incluindo conformidade com a LGPD), link de contato por e-mail, data da última atualização;
+* Fluxo de navegação: acessada a partir de "Privacidade" no Perfil;
+* Decisões de design: uso de card verde para o bloco "Nosso Compromisso", associando a cor a confiança e segurança; menção explícita à LGPD e ao direito de exclusão de dados, alinhando a interface aos requisitos legais já definidos nos Requisitos Não Funcionais (privacidade).
+
+22 – Ajuda & Suporte
+
+Central de suporte e perguntas frequentes do sistema.
+* Objetivo: oferecer autoatendimento e suporte ao usuário sobre o funcionamento do app;
+* Funcionalidades: consultar perguntas frequentes (FAQ) em formato expansível (acordeão), enviar e-mail para a equipe de suporte;
+* Componentes utilizados: banner "Central de Suporte", lista de perguntas frequentes em acordeão (com seta indicando expansão), bloco "Ainda precisa de ajuda?" com atalho de e-mail;
+* Fluxo de navegação: acessada a partir de "Ajuda & Suporte" no Perfil;
+* Decisões de design: perguntas frequentes cobrindo especificamente as funcionalidades mais complexas do sistema (categorização por IA, Modo Freelancer, diferença entre renda fixa e variável), antecipando as dúvidas mais prováveis dos usuários e reduzindo a necessidade de contato direto com o suporte.
 
 ## UI / UX
 
