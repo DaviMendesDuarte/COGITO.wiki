@@ -54,6 +54,84 @@ Personas representando os principais perfis de usuários do sistema.
 
 ## Heurísticas de Nielsen
 
+Análise heurística do protótipo C.O.G.I.T.O 2.0, aplicativo mobile de assistente financeiro inteligente. Foram avaliadas 19 telas do protótipo (Login, Home/Dashboard, Extrato, Orçamentos, Análise de Gastos, CONRADO/assistente, Perfil, Notificações e os modais de Novo Lançamento e Novo Orçamento), com base nas 10 Heurísticas de Usabilidade de Jakob Nielsen.
+
+01 – Visibilidade do status do sistema
+
+O app apresenta bons indicadores de status em alguns contextos, mas falha em momentos críticos de interação.
+* Pontos positivos: indicador "Online" no CONRADO, contador de notificações não lidas, badge de notificações na Home, badges "IA" nas transações categorizadas automaticamente;
+* Problemas: orçamento com 83,3% consumido não muda a cor da barra de progresso (sem distinção visual de criticidade); tela de Login sem spinner ou feedback visual durante a autenticação; tooltip do gráfico de barras aparece em inglês;
+* Melhorias sugeridas: usar semáforo de cores nas barras de progresso dos orçamentos (verde/amarelo/vermelho) e traduzir/personalizar os tooltips dos gráficos para o português.
+
+02 – Correspondência entre o sistema e o mundo real
+
+O app usa linguagem natural e familiar ao público brasileiro, com terminologia financeira acessível e ícones representativos.
+* Pontos positivos: placeholders com linguagem cotidiana (ex: "Ex: Almoço com a família..."), avisos claros e preventivos sobre limite de orçamento, uso de expressões como "83,3% usado" de forma intuitiva;
+* Melhorias sugeridas: personalizar o tooltip do gráfico para pt-BR; padronizar o nome do assistente em todo o app como "CONRADO"; revisar ícones de categoria com o público-alvo.
+
+03 – Controle e liberdade do usuário
+
+O app oferece saídas claras em alguns fluxos, mas apresenta falhas em ações destrutivas e fluxos sem reversão.
+* Pontos positivos: botão "Cancelar" e ícone "X" no modal de Novo Lançamento, seta de voltar nas telas internas, botão "Marcar todas" nas notificações;
+* Problemas: não há opção visível para editar ou excluir um orçamento existente; no modal de Novo Lançamento, após avançar não é possível voltar para editar sem reiniciar o fluxo;
+* Melhorias sugeridas: adicionar opção de editar orçamento (ícone de lápis nos cards) e permitir retornar a passos anteriores do fluxo sem perder os dados preenchidos.
+
+04 – Consistência e padrões
+
+O app tem boa consistência visual geral (paleta laranja/navy, cards com radius consistente, tipografia hierárquica), com inconsistências pontuais.
+* Pontos positivos: toggles visualmente consistentes entre telas, ícones de categoria repetidos nos mesmos formatos em diferentes telas, tab bar com layout e comportamento padronizados, botões primários sempre em laranja (#E8820C);
+* Melhorias sugeridas: criar um Design System formal com componentes de alerta padronizados, customizar os tooltips dos gráficos para seguir o visual do app, revisar hierarquia visual dos cards de Orçamentos.
+
+05 – Prevenção de erros
+
+Vários fluxos permitem ações potencialmente danosas sem confirmação, e formulários aceitam submissão em estados inválidos.
+* Pontos positivos: aviso preventivo em card amarelo quando o gasto atinge 80% do orçamento, toggle Semanal/Mensal evita erros de digitação, alertas de orçamento configuráveis;
+* Problemas: botão "Criar Orçamento" fica ativo mesmo sem valor definido; ausência de confirmação antes de excluir a conta; sem mensagens de erro para login inválido, campo vazio ou falha de rede;
+* Melhorias sugeridas: exibir notificação e badge visual quando o orçamento atingir 70% e 90% do limite; validar formato de e-mail ao sair do campo (onBlur) antes da submissão.
+
+06 – Reconhecimento em vez de memorização
+
+O app aplica bem o princípio de reconhecimento em toda a interface, com ícones consistentes, labels claros e contexto sempre visível.
+* Pontos positivos: grid de categorias com ícone + label nos modais, dropdown de categorias com ícone + nome, seção "Acesso Rápido" na Home com ícones e labels, exibição de valores (ex: "R$ 850,50 de R$ 1.000,00") elimina cálculo mental;
+* Melhorias sugeridas: adicionar tooltip explicativo ao badge "IA", incluir legenda inline nos gráficos de donut e barras, manter labels de categorias completos e visíveis no gráfico de pizza.
+
+07 – Flexibilidade e eficiência de uso
+
+O app oferece algumas funcionalidades que aumentam a eficiência, mas falta personalização para usuários avançados e atalhos para ações recorrentes.
+* Pontos positivos: acesso rápido na Home, filtros no Extrato, ações rápidas no CONRADO, segmented control de tamanho da fonte e modo escuro, botão flutuante (FAB) para adicionar lançamento;
+* Problemas: nenhuma opção de autenticação biométrica; sem filtro por período (data inicial/final) no Extrato; sem atalho de swipe para ações comuns;
+* Melhorias sugeridas: implementar autenticação biométrica como login rápido e atalho de swipe para ações comuns (ex: excluir/editar transação, como em apps de e-mail).
+
+08 – Estética e design minimalista
+
+O app tem visual moderno e bem construído na maioria das telas, com algumas telas concentrando informação em excesso.
+* Pontos positivos: modal de Novo Lançamento limpo e hierarquizado, "Zona de Perigo" destacada visualmente de forma proporcional ao risco, balanço do período em card visualmente eficiente;
+* Melhorias sugeridas: corrigir o gráfico de pizza para exibir labels completos, mover o banner de "Plano Premium" para uma seção menos central, arredondar percentuais para números inteiros (ex: 83% em vez de 83,3%).
+
+09 – Ajudar os usuários a reconhecer, diagnosticar e corrigir erros
+
+Um dos pontos mais críticos do protótipo, junto com Prevenção de Erros.
+* Pontos positivos: feedback positivo (ex: card verde "Parabéns! Economia em transporte"), notificações confirmando ações realizadas (conta atualizada, orçamento criado);
+* Problemas: falta equivalente de feedback para erros; sem estado visual de erro para falha de sincronização bancária; sem opção de corrigir categoria de uma transação diretamente na lista; barras de orçamento não indicam claramente quando o limite é ultrapassado;
+* Melhorias sugeridas: adicionar estado de erro com botão "Tentar novamente", permitir edição de categoria direto na lista, usar vermelho e texto "Limite estourado!" quando ultrapassar 100%, criar telas de estado vazio com ilustração e call-to-action.
+
+10 – Ajuda e documentação
+
+O app carece de canais de suporte e documentação contextual em pontos importantes.
+* Pontos positivos: campo de chat do CONRADO funciona como suporte conversacional integrado, card de "Atenção" no Novo Orçamento explica o comportamento do alerta, ações rápidas pré-definidas funcionam como guia de uso;
+* Problemas: tela de Perfil não possui opção de "Ajuda", "Fale conosco" ou "Central de suporte"; seleção entre "Renda Fixa" e "Renda Variável" não explica o impacto dessa escolha; badge "IA" não tem documentação inline;
+* Melhorias sugeridas: criar fluxo de onboarding de 4 telas após o cadastro; adicionar item "Ajuda & Suporte" no menu de Configurações; adicionar tooltip explicativo na seleção de tipo de renda.
+
+Problemas prioritários (ordenados por impacto)
+
+* Alto impacto: tooltip do gráfico em inglês; botão "Criar Orçamento" ativo sem valor definido; ausência de confirmação antes de excluir conta; sem feedback de carregamento (login, salvar lançamento, sincronizar contas); orçamento em 83,3% sem alerta visual diferenciado; sem mensagens de erro para login inválido;
+* Médio impacto: inconsistência de nome do assistente (corrigido para CONRADO em todo o app); texto cortado no gráfico de pizza; sem opção de editar/excluir transação no Extrato; sem atalho biométrico ou "lembrar login";
+* Baixo impacto: badge "IA" sem explicação do que significa; ausência de central de ajuda/FAQ.
+
+Conclusão
+
+O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com fluxo principal (Home → Extrato → Orçamentos → Análise → CONRADO) logicamente organizado e identidade visual consistente. O app atende com qualidade às heurísticas de Correspondência com o Mundo Real e Reconhecimento em vez de Memorização. Os pontos críticos estão concentrados em Prevenção de Erros e Recuperação diante de Erros — falhas relevantes para um app que lida com dados financeiros sensíveis. Recomenda-se, após as correções prioritárias, um teste de usabilidade com 5 a 8 usuários reais do perfil-alvo para validar as melhorias.
+
 ## Protótipo
 
 ## UI / UX
