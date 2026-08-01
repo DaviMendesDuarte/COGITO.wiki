@@ -179,6 +179,8 @@ O C.O.G.I.T.O 2.0 é um protótipo bem estruturado visual e funcionalmente, com 
 
 01 – Login
 
+<img width="496" height="907" alt="login" src="https://github.com/user-attachments/assets/8496d2f8-b28a-4b4f-b4a5-37124cc6183c" />
+
 Tela de entrada do sistema, permitindo que o usuário se autentique para acessar suas informações financeiras.
 * Objetivo: autenticar o usuário no sistema;
 * Funcionalidades: login por e-mail e senha, opção "Esqueci minha senha", login social via Google, atalho para Cadastro;
@@ -188,6 +190,9 @@ Tela de entrada do sistema, permitindo que o usuário se autentique para acessar
 
 02 – Cadastro
 
+<img width="514" height="895" alt="cadastro2" src="https://github.com/user-attachments/assets/29f66b2c-88db-4f62-bb6c-ad658734d308" />
+<img width="466" height="893" alt="cadastro 2" src="https://github.com/user-attachments/assets/ea785b7e-77c6-4b53-9448-3d250ee41912" />
+
 Tela de criação de conta para novos usuários do sistema.
 * Objetivo: coletar os dados essenciais para registrar um novo usuário na plataforma;
 * Funcionalidades: preencher dados pessoais, definir senha, selecionar tipo de renda, aceitar termos de uso e política de privacidade, criar conta, cadastrar-se via Google;
@@ -196,6 +201,10 @@ Tela de criação de conta para novos usuários do sistema.
 * Decisões de design: mesma identidade visual da tela de Login (fundo navy no topo, card branco arredondado), mantendo consistência entre as telas de autenticação; apenas Nome, E-mail e Senha são obrigatórios, enquanto Telefone e Idade são opcionais, reduzindo a fricção no cadastro; campo de Tipo de Renda já solicitado no cadastro, antecipando a personalização das recomendações do CONRADO desde o início do uso.
 
 03 – Início (Home/Dashboard)
+
+<img width="511" height="1030" alt="Home1" src="https://github.com/user-attachments/assets/3bcde24e-7e35-4514-8ba7-2fcd26c0c51a" />
+<img width="506" height="1024" alt="Home2" src="https://github.com/user-attachments/assets/0917ebea-e472-402f-a3da-963856f88bc1" />
+
 
 Tela principal do sistema, exibida logo após o login, reunindo uma visão geral das finanças do usuário.
 * Objetivo: apresentar de forma rápida e visual a situação financeira atual do usuário;
@@ -208,10 +217,15 @@ Tela principal do sistema, exibida logo após o login, reunindo uma visão geral
 
 Tela de consulta detalhada das movimentações financeiras, dividida em duas abas: Transações e Relatórios.
 
+<img width="498" height="1024" alt="extrato" src="https://github.com/user-attachments/assets/b98e5371-4749-4195-a612-4418c2dcbf0a" />
+
+
 Aba Transações:
 * Objetivo: permitir consulta e busca detalhada de todas as transações registradas;
 * Funcionalidades: buscar transação por texto, filtrar por categoria, alternar entre visualização em cards ou lista, exportar dados (Excel), navegar para Orçamentos/Metas/Análise;
 * Componentes utilizados: cards de resumo (Receitas em verde, Despesas em vermelho), campo de busca, dropdown de categoria, botões de atalho coloridos (Orçamentos, Metas, Exportar, Análise), toggle de visualização (grid/lista), lista de transações com ícone, categoria, data, badge "IA" e valor;
+
+<img width="502" height="1028" alt="extrato2" src="https://github.com/user-attachments/assets/b240aaad-15d1-40d6-93f5-bbca285e1174" />
 
 Aba Relatórios:
 * Objetivo: apresentar análises visuais consolidadas do período selecionado;
@@ -223,6 +237,8 @@ Aba Relatórios:
 
 05 – Orçamentos
 
+<img width="499" height="1032" alt="orçamento" src="https://github.com/user-attachments/assets/654aa835-f0ac-4b7b-a921-efe3daf247cc" />
+
 Tela de controle de gastos por categoria, com definição de limites mensais.
 * Objetivo: permitir ao usuário definir e acompanhar limites de gastos por categoria;
 * Funcionalidades: visualizar orçamento total consolidado, criar novo orçamento, editar orçamento existente, exportar dados;
@@ -232,6 +248,9 @@ Tela de controle de gastos por categoria, com definição de limites mensais.
 
 06 – CONRADO (Assistente Financeiro IA)
 
+<img width="500" height="1027" alt="conrado" src="https://github.com/user-attachments/assets/4028fa3d-a9c0-4142-8f87-dbb4919a1407" />
+
+
 Tela do assistente inteligente do sistema, que interpreta os dados financeiros do usuário e oferece insights e sugestões.
 * Objetivo: oferecer suporte inteligente e conversacional para interpretação das finanças do usuário;
 * Funcionalidades: visualizar dicas rotativas, visualizar insights automáticos (alertas, elogios por economia, metas atingíveis), acessar ações rápidas pré-definidas (Analisar meus gastos, Dicas de economia, Revisar orçamentos, Projeção futura), enviar pergunta livre por texto;
@@ -239,7 +258,9 @@ Tela do assistente inteligente do sistema, que interpreta os dados financeiros d
 * Fluxo de navegação: acessada pela tab bar inferior ou pelo atalho "Falar com CONRADO" na Home;
 * Decisões de design: identidade visual própria para o assistente (coroa como símbolo, indicador de status "Online" para reforçar sensação de assistente ativo), uso de cores semânticas nos cards de insight para comunicar o tom da mensagem (alerta, elogio, oportunidade) rapidamente.
 
-07 – Modal: Novo Lançamento
+07 – Novo Lançamento:
+
+<img width="524" height="665" alt="Novo lançamento" src="https://github.com/user-attachments/assets/523b067f-b2df-43fc-a2c5-eada5e7f6675" />
 
 Formulário para registro manual de uma movimentação financeira.
 * Objetivo: permitir o registro rápido de uma receita, despesa ou transferência;
@@ -250,6 +271,10 @@ Formulário para registro manual de uma movimentação financeira.
 
 08 – Perfil
 
+<img width="500" height="1031" alt="perfil" src="https://github.com/user-attachments/assets/a12e2e0f-5dd7-4042-8696-7eed940540a9" />
+<img width="504" height="1032" alt="perfil2" src="https://github.com/user-attachments/assets/6d9756bc-9347-4497-b414-b4e0771ba278" />
+
+
 Tela de gerenciamento de dados pessoais, plano, preferências e configurações da conta.
 * Objetivo: centralizar as informações da conta e as opções de configuração do usuário;
 * Funcionalidades: visualizar dados pessoais, fazer upgrade de plano, ativar modo escuro, ajustar tamanho da fonte, ativar/desativar notificações push, definir tipo de renda (fixa ou variável), acessar contas vinculadas, acessar privacidade, acessar ajuda e suporte, excluir conta, sair da conta;
@@ -258,6 +283,8 @@ Tela de gerenciamento de dados pessoais, plano, preferências e configurações 
 * Decisões de design: separação visual clara da "Zona de Perigo" com borda e texto em vermelho, sinalizando risco antes de ações destrutivas (excluir conta); opções de acessibilidade (fonte, modo escuro) agrupadas e de fácil acesso, próximas ao topo da tela.
 
 09 – Notificações
+
+<img width="501" height="890" alt="notificação" src="https://github.com/user-attachments/assets/01c69296-0e02-4c01-ae76-15d3ded2eca1" />
 
 Central de alertas e avisos do sistema.
 * Objetivo: manter o usuário informado sobre eventos relevantes relacionados às suas finanças;
@@ -268,6 +295,8 @@ Central de alertas e avisos do sistema.
 
 10 – Planejamento – Renda Variável (Modo Freelancer)
 
+<img width="508" height="1027" alt="renda variavel" src="https://github.com/user-attachments/assets/cb750843-14a5-4f4e-b642-02b1859d1b77" />
+
 Tela voltada a usuários com renda variável, com projeções e recomendações automáticas de orçamento.
 * Objetivo: auxiliar usuários com renda instável (freelancers/autônomos) a planejar seus gastos com base no histórico de ganhos;
 * Funcionalidades: visualizar média de renda dos últimos meses, visualizar evolução da renda ao longo do tempo, visualizar orçamento recomendado por categoria, acessar dicas específicas para renda variável;
@@ -276,6 +305,10 @@ Tela voltada a usuários com renda variável, com projeções e recomendações 
 * Decisões de design: uso de insight automático em destaque (card verde) logo no topo para dar valor imediato ao usuário; recomendação de orçamento já pré-calculada nas proporções 70/15/15 (fixo/emergência/investimento), reduzindo a necessidade de planejamento manual.
 
 11 – Planos e Assinatura
+
+<img width="516" height="894" alt="Plano1" src="https://github.com/user-attachments/assets/04e7a4bf-cfc8-4fa6-b2de-4899cc7e2614" />
+<img width="514" height="892" alt="Plano2" src="https://github.com/user-attachments/assets/bab9f9b1-25ea-4ecc-aceb-631e3eeee889" />
+<img width="514" height="891" alt="Plano3" src="https://github.com/user-attachments/assets/92d33c8c-2831-4340-84f0-d2c4a4912ae3" />
 
 Tela de comparação e upgrade de plano do sistema.
 * Objetivo: apresentar os planos disponíveis e permitir upgrade do usuário;
@@ -286,6 +319,8 @@ Tela de comparação e upgrade de plano do sistema.
 
 12 – Análise de Gastos
 
+<img width="499" height="898" alt="analise de gastos" src="https://github.com/user-attachments/assets/80567bf8-3d51-4a66-af2a-5c49093fd8b7" />
+
 Tela dedicada à visualização detalhada da distribuição de despesas por categoria.
 * Objetivo: apresentar uma análise visual aprofundada dos gastos do usuário no período;
 * Funcionalidades: visualizar distribuição percentual de gastos por categoria, consultar detalhamento de valores por categoria com variação em relação ao período anterior;
@@ -294,6 +329,8 @@ Tela dedicada à visualização detalhada da distribuição de despesas por cate
 * Decisões de design: uso de setas e cores (vermelho/verde) para indicar rapidamente se o gasto da categoria aumentou ou diminuiu em relação ao período anterior, complementando o gráfico de pizza com contexto de tendência.
 
 13 – Metas Financeiras
+
+<img width="502" height="893" alt="meta finaceiras" src="https://github.com/user-attachments/assets/af8a0e63-af58-4680-9819-9fb1bbca122f" />
 
 Tela de definição e acompanhamento de objetivos financeiros de médio/longo prazo.
 * Objetivo: permitir ao usuário criar, acompanhar e gerenciar metas financeiras;
@@ -304,6 +341,8 @@ Tela de definição e acompanhamento de objetivos financeiros de médio/longo pr
 
 14 – Minhas Contas
 
+<img width="502" height="894" alt="minha contas" src="https://github.com/user-attachments/assets/6fc5ed6f-b2b8-4b5e-aff4-f8b8a57d6a9a" />
+
 Tela de visão consolidada das contas bancárias e cartões vinculados ao sistema.
 * Objetivo: apresentar o panorama patrimonial do usuário a partir das contas conectadas;
 * Funcionalidades: visualizar patrimônio total, visualizar dívidas totais, consultar saldo individual de cada conta/cartão, sincronizar dados manualmente, adicionar nova conta;
@@ -311,7 +350,9 @@ Tela de visão consolidada das contas bancárias e cartões vinculados ao sistem
 * Fluxo de navegação: acessada pelo atalho "Contas" no "Acesso Rápido" da Home; o botão "+ Adicionar" leva ao modal de Adicionar Conta Bancária;
 * Decisões de design: separação visual clara entre "Contas Bancárias" (saldo positivo, cor navy) e "Cartões de Crédito" (saldo devedor destacado em vermelho), evitando que o usuário confunda patrimônio disponível com dívida; mensagem de segurança reforçando confiança na sincronização bancária (Open Finance).
 
-15 – Modal: Novo Orçamento
+15 –  Novo Orçamento:
+
+<img width="512" height="523" alt="novo orçamento" src="https://github.com/user-attachments/assets/8526c670-48e7-4896-9af2-c71d7f988b74" />
 
 Formulário para criação de um orçamento por categoria.
 * Objetivo: permitir a criação de um limite de gasto mensal para uma categoria específica;
@@ -322,6 +363,8 @@ Formulário para criação de um orçamento por categoria.
 
 16 – Modo Freelancer: Visão Geral
 
+<img width="502" height="889" alt="modo freelande VG" src="https://github.com/user-attachments/assets/ea212e71-3237-471a-8dcd-a602b2005492" />
+
 Aba inicial do Modo Freelancer, com panorama da atividade profissional do usuário.
 * Objetivo: apresentar uma visão consolidada da atividade profissional (clientes e despesas) de usuários com o Modo Freelancer ativado;
 * Funcionalidades: visualizar número de clientes ativos e projetos, visualizar distribuição de receita por cliente, consultar despesas profissionais por categoria;
@@ -330,6 +373,8 @@ Aba inicial do Modo Freelancer, com panorama da atividade profissional do usuár
 * Decisões de design: selo "PREMIUM" em destaque no topo, reforçando que a funcionalidade faz parte do plano pago; separação clara entre visão consolidada (Visão Geral), gestão individual (Clientes) e controle contábil (Separação) por meio de abas, evitando sobrecarregar uma única tela.
 
 17 – Modo Freelancer: Clientes
+
+<img width="495" height="902" alt="modo freelancer CL" src="https://github.com/user-attachments/assets/d97dbce3-9cb2-4284-bf1a-7dc728d43bf1" />
 
 Aba de gestão individual dos clientes do usuário freelancer.
 * Objetivo: permitir o acompanhamento financeiro por cliente/projeto;
@@ -340,6 +385,8 @@ Aba de gestão individual dos clientes do usuário freelancer.
 
 18 – Modo Freelancer: Separação
 
+<img width="504" height="889" alt="modo freelancer Sp" src="https://github.com/user-attachments/assets/ec009ed8-2e27-4f0e-bffe-b382a9555174" />
+
 Aba de separação automática entre finanças pessoais e profissionais.
 * Objetivo: evitar a mistura entre dinheiro pessoal e profissional, facilitando o controle financeiro e a declaração de impostos;
 * Funcionalidades: visualizar total de receitas profissionais e despesas pessoais, consultar transações recentes já categorizadas automaticamente como pessoal ou profissional;
@@ -349,6 +396,8 @@ Aba de separação automática entre finanças pessoais e profissionais.
 
 19 – Vincular Contas
 
+<img width="483" height="895" alt="vincular conta" src="https://github.com/user-attachments/assets/4cd78e15-098f-4a22-92d7-e83ebf22965f" />
+
 Tela de gerenciamento das conexões bancárias via Open Finance.
 * Objetivo: permitir a vinculação e o gerenciamento de contas bancárias externas;
 * Funcionalidades: visualizar contas já vinculadas, remover conta vinculada, adicionar nova conta a partir de bancos populares pré-listados;
@@ -356,7 +405,9 @@ Tela de gerenciamento das conexões bancárias via Open Finance.
 * Fluxo de navegação: acessada a partir de "Vincular Contas" no Perfil; leva ao modal de "Adicionar Conta Bancária";
 * Decisões de design: grid de bancos populares com ícones/cores reconhecíveis da marca de cada banco, reduzindo a fricção do processo de vinculação; mensagem de segurança logo no topo para gerar confiança antes de qualquer ação sensível.
 
-20 – Modal: Adicionar Conta Bancária
+20 –  Adicionar Conta Bancária:
+
+<img width="508" height="538" alt="adiciona nova conta bancaria" src="https://github.com/user-attachments/assets/54c4f731-5536-4402-a8e1-f5ce20e7a228" />
 
 Formulário para vinculação manual de uma conta bancária.
 * Objetivo: coletar os dados necessários para vincular uma nova conta bancária ao sistema;
@@ -367,6 +418,9 @@ Formulário para vinculação manual de uma conta bancária.
 
 21 – Privacidade
 
+<img width="502" height="892" alt="privacidade 1" src="https://github.com/user-attachments/assets/e7b68ca0-e97e-452c-8d3f-c93d503bc4b9" />
+<img width="502" height="897" alt="privacidade2" src="https://github.com/user-attachments/assets/cdc9cb64-f85d-46d5-8acb-7e71b05f50b5" />
+
 Tela informativa sobre o tratamento de dados do usuário pelo sistema.
 * Objetivo: comunicar de forma transparente como os dados do usuário são coletados, usados e protegidos;
 * Funcionalidades: consultar informações sobre monitoramento de segurança, uso de dados pela IA, compromissos de privacidade da empresa, contato com a equipe de privacidade;
@@ -375,6 +429,8 @@ Tela informativa sobre o tratamento de dados do usuário pelo sistema.
 * Decisões de design: uso de card verde para o bloco "Nosso Compromisso", associando a cor a confiança e segurança; menção explícita à LGPD e ao direito de exclusão de dados, alinhando a interface aos requisitos legais já definidos nos Requisitos Não Funcionais (privacidade).
 
 22 – Ajuda & Suporte
+
+<img width="500" height="891" alt="ajuda   suporte" src="https://github.com/user-attachments/assets/8f51328d-1885-4bab-9e92-6ef86e38ba9e" />
 
 Central de suporte e perguntas frequentes do sistema.
 * Objetivo: oferecer autoatendimento e suporte ao usuário sobre o funcionamento do app;
