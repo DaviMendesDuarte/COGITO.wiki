@@ -4,11 +4,7 @@
 
 ---
 
-<br><br>
-
 # Introdução
-
-<br>
 
 ## Integrantes
 
