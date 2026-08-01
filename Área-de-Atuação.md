@@ -2,7 +2,7 @@
 
 ## Microrregião
 
-O **C.O.G.I.T.O.** será implantado inicialmente no **Centro Expandido de São Paulo**, abrangendo distritos como Sé, República, Bela Vista, Consolação, Liberdade, Bom Retiro e Santa Cecília. A escolha dessa região deve-se à alta densidade populacional, infraestrutura tecnológica consolidada, concentração de empresas e forte presença do setor financeiro, fatores que tornam o local ideal para validar o sistema. :contentReference[oaicite:0]{index=0}
+O **C.O.G.I.T.O.** será implantado inicialmente no **Centro Expandido de São Paulo**, abrangendo distritos como Sé, República, Bela Vista, Consolação, Liberdade, Bom Retiro e Santa Cecília. A escolha dessa região deve-se à alta densidade populacional, infraestrutura tecnológica consolidada, concentração de empresas e forte presença do setor financeiro, fatores que tornam o local ideal para validar o sistema
 
 ### Justificativa
 
@@ -10,7 +10,7 @@ O **C.O.G.I.T.O.** será implantado inicialmente no **Centro Expandido de São P
 - Elevada concentração de pequenas e médias empresas, bancos e fintechs.
 - Público com alta maturidade digital e grande utilização de serviços financeiros.
 - Infraestrutura urbana e tecnológica preparada para soluções digitais.
-- Ambiente favorável para validar e aperfeiçoar o sistema antes da expansão. :contentReference[oaicite:1]{index=1}
+- Ambiente favorável para validar e aperfeiçoar o sistema antes da expansão. :contentReference
 
 ---
 
