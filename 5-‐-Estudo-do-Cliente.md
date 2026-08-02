@@ -1,9 +1,5 @@
 # 5. Estudo do Cliente
 
-## Projeto C.O.G.I.T.O. — Controle de Orçamentos e Gestão Inteligente, Técnico e Objetivo
-
-Esta página apresenta o Estudo do Cliente do projeto **C.O.G.I.T.O.**, elaborado com base na pesquisa de campo realizada pelo projeto e nas análises descritas na documentação original.
-
 ---
 
 ## 5.1 Quem são os clientes?
@@ -117,12 +113,6 @@ Para usuários que deixarem de utilizar o sistema:
 - Pesquisas de motivo de abandono.
 - Divulgação de novas funcionalidades.
 - Simplificação do retorno ao aplicativo.
-
-## Programa de Indicação
-
-- Sistema "Indique um Amigo".
-- Benefícios temporários para usuários que realizarem indicações.
-- Incentivo ao marketing boca a boca.
 
 ## Promoções
 
