@@ -1,5 +1,3 @@
-# 5. Estudo do Cliente
-
 ---
 
 ## 5.1 Quem são os clientes?
