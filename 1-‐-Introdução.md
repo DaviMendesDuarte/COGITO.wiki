@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="https://i.imgur.com/jP2QAr0.png" alt="COGITO Logo" ">
-</p>
-
----
-
 # Introdução
 
 ## Integrantes
