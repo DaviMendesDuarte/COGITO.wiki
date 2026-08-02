@@ -2,13 +2,11 @@
   <img src="https://i.imgur.com/jP2QAr0.png">
 </p>
 
+# Home
+
 Bem-vindo à documentação oficial do **COGITO**.
 
-Esta Wiki reúne toda a documentação desenvolvida durante a elaboração do Trabalho de Conclusão de Curso (TCC), servindo como o principal repositório das informações relacionadas ao planejamento, análise, desenvolvimento e evolução do projeto.
-
-Seu objetivo é centralizar os estudos, pesquisas, levantamentos, protótipos e demais artefatos produzidos pela equipe, permitindo acompanhar de forma organizada cada etapa do desenvolvimento do sistema. A estrutura da documentação foi organizada em páginas independentes, facilitando a consulta dos conteúdos e a atualização contínua das informações ao longo do projeto, conforme proposto para a documentação do TCC. :contentReference[oaicite:0]{index=0}
-
-Cada seção aborda um aspecto específico do desenvolvimento, desde a definição do problema até as análises técnicas, estudos de mercado, prototipagem e requisitos legais envolvidos na construção da solução.
+Esta Wiki reúne toda a documentação produzida durante o desenvolvimento do Trabalho de Conclusão de Curso (TCC), organizando estudos, pesquisas, análises e demais artefatos desenvolvidos pela equipe. Seu objetivo é documentar todas as etapas do projeto de forma clara, estruturada e continuamente atualizada, permitindo acompanhar a evolução do sistema desde sua concepção até a conclusão. :contentReference[oaicite:0]{index=0}
 
 ---
 
@@ -16,60 +14,168 @@ Cada seção aborda um aspecto específico do desenvolvimento, desde a definiç�
 
 A documentação está organizada nas seguintes páginas:
 
-## [[1 - Introdução]]
+---
 
-Apresenta uma visão geral do projeto, contextualizando sua proposta, o problema identificado, os objetivos da solução, o público-alvo, a área de atuação e os benefícios esperados. Também reúne informações sobre a equipe e a organização inicial do projeto.
+# 1 - Introdução
+
+**Acessar página:** [[1. Introdução]]
+
+Nesta seção são apresentados os fundamentos do projeto.
+
+### Conteúdo
+
+- Visão geral do projeto;
+- Integrantes da equipe;
+- Função de cada integrante;
+- Objetivos do sistema;
+- Problema identificado;
+- Público-alvo;
+- Benefícios esperados;
+- Área de atuação;
+- Funcionamento da solução.
 
 ---
 
-## [[2 - Estudo de Viabilidade]]
+# 2 - Estudo de Viabilidade
 
-Contém as análises que demonstram a viabilidade do desenvolvimento do sistema, abrangendo aspectos operacionais, técnicos, econômicos e de cronograma. Nesta seção são apresentados os recursos necessários, as tecnologias utilizadas, a divisão das atividades e o planejamento geral do projeto.
+**Acessar página:** [[2. Estudo de Viabilidade]]
 
----
+Apresenta as análises que demonstram a viabilidade do desenvolvimento do sistema.
 
-## [[3 - Técnicas de Levantamento de Requisitos]]
+### Conteúdo
 
-Documenta os métodos utilizados para compreender as necessidades dos futuros usuários do sistema. Inclui entrevistas, questionários, análise dos resultados obtidos, pesquisas complementares e o levantamento de normas, regulamentações e boas práticas que influenciam o desenvolvimento da solução.
-
----
-
-## [[4 - Prototipagem]]
-
-Reúne toda a documentação referente ao planejamento da solução, incluindo requisitos funcionais e não funcionais, personas, fluxos de interação, análise das heurísticas de Nielsen, interface do sistema, decisões de UI/UX e os protótipos desenvolvidos durante o projeto.
-
----
-
-## [[5 - Estudo do Cliente]]
-
-Apresenta o estudo do público-alvo, identificando seus perfis, necessidades, comportamentos e expectativas. Também contempla estratégias relacionadas à retenção, fidelização, atendimento, coleta de feedback e melhoria contínua do produto.
+- Viabilidade operacional;
+- Viabilidade técnica;
+- Viabilidade econômica;
+- Viabilidade de cronograma;
+- Tecnologias utilizadas;
+- Recursos necessários;
+- Planejamento do projeto.
 
 ---
 
-## [[6 - Área de Atuação]]
+# 3 - Técnicas de Levantamento de Requisitos
 
-Descreve o segmento de mercado em que o sistema será aplicado, justificando sua implantação inicial e apresentando perspectivas de expansão para novas regiões, públicos ou oportunidades de crescimento.
+**Acessar página:** [[3. Técnicas de Levantamento de Requisitos]]
+
+Descreve como foram identificadas as necessidades dos usuários.
+
+### Conteúdo
+
+- Entrevistas;
+- Questionários;
+- Análise dos resultados;
+- Levantamento de requisitos;
+- Normas e regulamentações;
+- Pesquisas realizadas.
 
 ---
 
-## [[7 - Concorrentes]]
+# 4 - Prototipagem
 
-Apresenta uma análise comparativa entre o projeto e outras soluções existentes no mercado, identificando concorrentes diretos e indiretos, seus principais recursos, vantagens, limitações e os diferenciais propostos pelo COGITO.
+**Acessar página:** [[4. Prototipagem]]
+
+Documenta o planejamento e o desenvolvimento da solução proposta.
+
+### Conteúdo
+
+- Requisitos funcionais;
+- Requisitos não funcionais;
+- Personas;
+- Fluxo de interação;
+- Heurísticas de Nielsen;
+- Interface do sistema;
+- UI/UX;
+- Protótipos desenvolvidos.
 
 ---
 
-## [[8 - Legislação e Aspectos Contratuais]]
+# 5 - Estudo do Cliente
 
-Reúne a documentação relacionada às normas, legislações e aspectos jurídicos considerados durante o desenvolvimento do sistema, incluindo LGPD, normas técnicas, políticas, contratos e demais documentos aplicáveis ao projeto.
+**Acessar página:** [[5. Estudo do Cliente]]
+
+Apresenta a análise do público-alvo e das estratégias de relacionamento.
+
+### Conteúdo
+
+- Perfil dos clientes;
+- Necessidades dos usuários;
+- Hábitos de consumo;
+- Estratégias de fidelização;
+- Atendimento ao cliente;
+- Coleta de feedback;
+- Melhoria contínua.
 
 ---
 
-## [[Referências]]
+# 6 - Área de Atuação
 
-Contém todas as fontes utilizadas durante a elaboração da documentação, incluindo artigos científicos, livros, normas técnicas, sites especializados e demais materiais que fundamentam os estudos realizados.
+**Acessar página:** [[6. Área de Atuação]]
+
+Descreve o mercado em que o sistema será aplicado e suas perspectivas de expansão.
+
+### Conteúdo
+
+- Microrregião;
+- Macrorregião;
+- Mercado de atuação;
+- Plano de expansão;
+- Oportunidades de crescimento.
+
+---
+
+# 7 - Concorrentes
+
+**Acessar página:** [[7. Concorrentes]]
+
+Apresenta um estudo das soluções existentes no mercado.
+
+### Conteúdo
+
+- Concorrentes diretos;
+- Concorrentes indiretos;
+- Comparação de funcionalidades;
+- Pontos fortes;
+- Pontos fracos;
+- Diferenciais do COGITO.
+
+---
+
+# 8 - Legislação e Aspectos Contratuais
+
+**Acessar página:** [[8. Legislação e Aspectos Contratuais]]
+
+Reúne toda a documentação jurídica e normativa relacionada ao projeto.
+
+### Conteúdo
+
+- LGPD;
+- Normas técnicas;
+- Regulamentações;
+- Contratos;
+- Política de Privacidade;
+- Termos de Uso;
+- Aspectos legais do sistema.
+
+---
+
+# Referências
+
+**Acessar página:** [[Referências]]
+
+Lista todas as fontes utilizadas durante o desenvolvimento da documentação.
+
+### Conteúdo
+
+- Artigos científicos;
+- Livros;
+- Normas técnicas;
+- Sites especializados;
+- Documentação oficial;
+- Demais referências bibliográficas.
 
 ---
 
 # Considerações
 
-A Wiki foi estruturada para registrar de forma organizada toda a evolução do projeto, permitindo que qualquer pessoa compreenda o processo de desenvolvimento por meio da documentação produzida. Cada página apresenta um conjunto específico de informações, formando uma documentação única, organizada e continuamente atualizada ao longo da execução do Trabalho de Conclusão de Curso. :contentReference[oaicite:1]{index=1}
+A estrutura desta Wiki foi planejada para facilitar a navegação e a consulta das informações relacionadas ao projeto. Cada página aborda uma etapa específica do desenvolvimento, permitindo acompanhar de forma organizada a evolução do COGITO durante todas as fases do Trabalho de Conclusão de Curso.
