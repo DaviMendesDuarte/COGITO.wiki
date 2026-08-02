@@ -1,135 +1,73 @@
-<p align="center">
-  <img src="https://i.imgur.com/jP2QAr0.png" alt="COGITO Logo" ">
-</p>
+# Home
+
+Bem-vindo à documentação oficial do **COGITO**.
+
+Esta Wiki reúne toda a documentação desenvolvida durante a elaboração do Trabalho de Conclusão de Curso (TCC), servindo como o principal repositório das informações relacionadas ao planejamento, análise, desenvolvimento e evolução do projeto.
+
+Seu objetivo é centralizar os estudos, pesquisas, levantamentos, protótipos e demais artefatos produzidos pela equipe, permitindo acompanhar de forma organizada cada etapa do desenvolvimento do sistema. A estrutura da documentação foi organizada em páginas independentes, facilitando a consulta dos conteúdos e a atualização contínua das informações ao longo do projeto, conforme proposto para a documentação do TCC. :contentReference[oaicite:0]{index=0}
+
+Cada seção aborda um aspecto específico do desenvolvimento, desde a definição do problema até as análises técnicas, estudos de mercado, prototipagem e requisitos legais envolvidos na construção da solução.
 
 ---
 
-<p align="center">
-  <strong>Controle de Orçamentos e Gestão Inteligente, Técnico e Objetivo</strong>
-</p>
+# Estrutura da Wiki
 
-<p align="center">
-  <!-- <a href="https://github.com/DaviMendesDuarte/COGITO">
-    <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status">
-  </a> -->
-  <a href="https://www.figma.com/make/JvtDo3mRwR5MIsaS6lJoyb/COGITO---Prot%C3%B3tipo-3.0?t=7rEi5qH0DLXvcCs7-1&preview-route=%2Fdashboard">
-    <img src="https://img.shields.io/badge/Figma-Protótipo-orange?style=for-the-badge&logo=figma&logoColor=white" alt="Protótipo">
-  <!-- </a>
-  <img src="https://img.shields.io/badge/Licença-Acadêmica-blue?style=for-the-badge" alt="Licença"> -->
-</p>
+A documentação está organizada nas seguintes páginas:
+
+## [[1 - Introdução]]
+
+Apresenta uma visão geral do projeto, contextualizando sua proposta, o problema identificado, os objetivos da solução, o público-alvo, a área de atuação e os benefícios esperados. Também reúne informações sobre a equipe e a organização inicial do projeto.
 
 ---
 
-# Sobre o Projeto
+## [[2 - Estudo de Viabilidade]]
 
-O **COGITO** é um sistema de gestão financeira desenvolvido para auxiliar no controle e na organização das finanças empresariais e residenciais. A plataforma permite que o usuário acompanhe receitas, despesas e saldo, oferecendo uma visão clara da situação financeira por meio de extratos mensais e da comparação entre diferentes períodos.
-
-O principal objetivo do sistema é proporcionar uma ferramenta prática e intuitiva para apoiar a tomada de decisões financeiras, contribuindo para uma gestão mais eficiente dos recursos.
+Contém as análises que demonstram a viabilidade do desenvolvimento do sistema, abrangendo aspectos operacionais, técnicos, econômicos e de cronograma. Nesta seção são apresentados os recursos necessários, as tecnologias utilizadas, a divisão das atividades e o planejamento geral do projeto.
 
 ---
 
-# Objetivos
+## [[3 - Técnicas de Levantamento de Requisitos]]
 
-- Organizar receitas e despesas de forma centralizada;
-- Disponibilizar extratos mensais para acompanhamento financeiro;
-- Permitir a comparação do saldo entre diferentes meses;
-- Atender tanto usuários residenciais quanto empresariais;
-- Facilitar a gestão financeira por meio de uma interface simples e objetiva.
+Documenta os métodos utilizados para compreender as necessidades dos futuros usuários do sistema. Inclui entrevistas, questionários, análise dos resultados obtidos, pesquisas complementares e o levantamento de normas, regulamentações e boas práticas que influenciam o desenvolvimento da solução.
 
 ---
 
-# Funcionalidades
+## [[4 - Prototipagem]]
 
-- Cadastro e gerenciamento de receitas;
-- Cadastro e gerenciamento de despesas;
-- Visualização do extrato mensal;
-- Comparação do saldo entre meses;
-- Controle financeiro para pessoas físicas e empresas.
+Reúne toda a documentação referente ao planejamento da solução, incluindo requisitos funcionais e não funcionais, personas, fluxos de interação, análise das heurísticas de Nielsen, interface do sistema, decisões de UI/UX e os protótipos desenvolvidos durante o projeto.
 
 ---
 
-# Status do Projeto
+## [[5 - Estudo do Cliente]]
 
-**Situação atual:** 🚧 **Em Desenvolvimento**
-
-### Etapas concluídas
-
-- ✅ Planejamento;
-- ✅ Levantamento de requisitos;
-- ✅ Protótipo;
-- ✅ Estrutura técnica.
-### Em andamento
-
-- 🚧 Desenvolvimento do sistema.
-### Próximas etapas
-
-- ⏳ Testes e validações;
-- ⏳ Correções e melhorias;
-- ⏳ Publicação da versão final.
+Apresenta o estudo do público-alvo, identificando seus perfis, necessidades, comportamentos e expectativas. Também contempla estratégias relacionadas à retenção, fidelização, atendimento, coleta de feedback e melhoria contínua do produto.
 
 ---
 
-# Protótipo
+## [[6 - Área de Atuação]]
 
-O protótipo desenvolvido no **Figma** pode ser acessado pelo link abaixo:
-
-🔗 [Acessar Protótipo no Figma](https://www.figma.com/make/JvtDo3mRwR5MIsaS6lJoyb/COGITO---Prot%C3%B3tipo-3.0?code-node-id=1-5&p=f&t=RDfj2W3AteWuRf2y-0&fullscreen=1)
+Descreve o segmento de mercado em que o sistema será aplicado, justificando sua implantação inicial e apresentando perspectivas de expansão para novas regiões, públicos ou oportunidades de crescimento.
 
 ---
 
-# Wiki
+## [[7 - Concorrentes]]
 
-Toda a documentação técnica e funcional do projeto está disponível na Wiki oficial do repositório.
-
-📚 [Acessar Wiki](https://github.com/DaviMendesDuarte/COGITO/wiki)
+Apresenta uma análise comparativa entre o projeto e outras soluções existentes no mercado, identificando concorrentes diretos e indiretos, seus principais recursos, vantagens, limitações e os diferenciais propostos pelo COGITO.
 
 ---
 
-# Tecnologias
+## [[8 - Legislação e Aspectos Contratuais]]
 
-As tecnologias utilizadas no desenvolvimento do projeto incluem:
-
-- Flutter
-- Dart
-- HeidiSQL
-- Antigravity
+Reúne a documentação relacionada às normas, legislações e aspectos jurídicos considerados durante o desenvolvimento do sistema, incluindo LGPD, normas técnicas, políticas, contratos e demais documentos aplicáveis ao projeto.
 
 ---
 
-# Equipe
+## [[Referências]]
 
-Projeto desenvolvido pelo **3º Desenvolvimento de Sistemas - Período Integral (PI 2026).**
-
-| Integrante | Função |
-|------------|---------|
-| Davi Mendes Duarte | Líder do projeto e Desenvolvimento |
-| Gustavo Luiz Machado | Desenvolvimento |
-| Davi Ribeiro Miranda | Documentação e Banco de Dados |
-| Ana Laura Garcia Pereira | Documentação |
-| Guilherme Silva André | Documentação |
-| Izabela de Souza Santos | Vice-líder, Documentação e Gerenciamento do Projeto |
-
----
-
-# Orientação
-
-**Professores Orientadores**
-
-- Pedro Ramires da Silva
-- Marcus Antônio Bretas
+Contém todas as fontes utilizadas durante a elaboração da documentação, incluindo artigos científicos, livros, normas técnicas, sites especializados e demais materiais que fundamentam os estudos realizados.
 
 ---
 
 # Considerações
 
-Este repositório contém o código-fonte e os demais artefatos relacionados ao desenvolvimento do Trabalho de Conclusão de Curso **COGITO**, desenvolvido no âmbito do Curso Técnico em Desenvolvimento de Sistemas.
-
-Para mais informações, consulte a **Wiki** do projeto.
-
----
-
-# Licença
-
-Este projeto possui finalidade exclusivamente **acadêmica**, sendo desenvolvido como requisito parcial para a conclusão do Curso Técnico em Desenvolvimento de Sistemas.
-
-Todos os direitos pertencem aos respectivos autores.
+A Wiki foi estruturada para registrar de forma organizada toda a evolução do projeto, permitindo que qualquer pessoa compreenda o processo de desenvolvimento por meio da documentação produzida. Cada página apresenta um conjunto específico de informações, formando uma documentação única, organizada e continuamente atualizada ao longo da execução do Trabalho de Conclusão de Curso. :contentReference[oaicite:1]{index=1}
