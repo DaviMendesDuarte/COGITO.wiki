@@ -1,4 +1,6 @@
-# Home
+<p align="center">
+  <img src="https://i.imgur.com/jP2QAr0.png">
+</p>
 
 Bem-vindo à documentação oficial do **COGITO**.
 
