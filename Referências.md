@@ -1,4 +1,4 @@
-# Referências — Wiki do Projeto C.O.G.I.T.O.
+# Referências 
 
 *Página consolidada com todas as referências bibliográficas utilizadas ao longo do TCC — Controle de Orçamentos e Gestão Inteligente, Técnico e Objetivo.*
 
@@ -122,5 +122,3 @@
 - COGITO. Documentação interna do projeto (TCC), contendo os resultados da pesquisa de levantamento de requisitos, entrevistas, análise dos dados e estudo das legislações aplicáveis.
 
 ---
-
-*Wiki do projeto C.O.G.I.T.O. — página consolidada de Referências, compilada a partir das páginas: Área de Atuação, Estudo do Cliente, Concorrentes, Estudo de Viabilidade e Cronograma, Prototipagem e Leis Inclusas.*
