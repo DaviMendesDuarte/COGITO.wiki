@@ -474,7 +474,7 @@ O aplicativo utiliza uma paleta baseada em laranja e azul-marinho (navy), com os
 
 Tipografia
 
-!!!!!!!!!!!HAVER!!!!!!!!!!!!!!!
+A Tipografia utiliza duas famílias: **Gotham Bold** para o logotipo, mantendo consistência com a identidade visual da marca, e **Roboto** para os textos do sistema como um todo, escolhida por ser simples e profissional.
 
 Acessibilidade
 
