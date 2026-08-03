@@ -6,7 +6,7 @@
 
 Bem-vindo à documentação oficial do **COGITO**.
 
-Esta Wiki reúne toda a documentação produzida durante o desenvolvimento do Trabalho de Conclusão de Curso (TCC), organizando estudos, pesquisas, análises e demais artefatos desenvolvidos pela equipe. Seu objetivo é documentar todas as etapas do projeto de forma clara, estruturada e continuamente atualizada, permitindo acompanhar a evolução do sistema desde sua concepção até a conclusão. :contentReference[oaicite:0]{index=0}
+Esta Wiki reúne toda a documentação produzida durante o desenvolvimento do Trabalho de Conclusão de Curso (TCC), organizando estudos, pesquisas, análises e demais artefatos desenvolvidos pela equipe. Seu objetivo é documentar todas as etapas do projeto de forma clara, estruturada e continuamente atualizada, permitindo acompanhar a evolução do sistema desde sua concepção até a conclusão.
 
 ---
 
