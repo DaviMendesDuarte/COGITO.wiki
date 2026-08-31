@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://i.imgur.com/jP2QAr0.png">
-</p>
+<img alt="github_thing" src="https://github.com/user-attachments/assets/69202e81-7672-4403-ad74-01165ff6928c" />
 
 # Home
 
