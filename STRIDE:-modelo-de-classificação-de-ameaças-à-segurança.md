@@ -14,7 +14,7 @@ Ocorre quando um atacante se passa por outra pessoa ou sistema para obter acesso
 
 - Propriedade violada: autenticidade.
 
-- Exemplo no C.O.G.I.T.O.: alguém acessar a conta financeira de outro usuário usando credenciais vazadas.
+- Exemplo no COGITO.: alguém acessar a conta financeira de outro usuário usando credenciais vazadas.
 
 - Defesas comuns: senhas fortes, autenticação multifator (MFA), tokens seguros (como JWT com expiração) e verificação de identidade.
 
@@ -66,6 +66,6 @@ Ocorre quando alguém obtém um nível de acesso maior do que o permitido. Um us
 
 O STRIDE costuma ser usado junto com um diagrama de fluxo de dados (DFD), que mostra como a informação circula entre usuários, aplicação, banco de dados e serviços externos. Sobre esse diagrama, a equipe examina cada elemento e cada fluxo, aplica as seis categorias, registra as ameaças encontradas, avalia o risco de cada uma e define as medidas de proteção. Esse processo é repetido sempre que o sistema muda.
 
-# Relevância para o C.O.G.I.T.O.
+# Relevância para o COGITO
 
 Por lidar com dados financeiros e pessoais sensíveis, como contas bancárias vinculadas via Open Finance, lançamentos, metas e CPF, o COGITO está exposto a todas as seis categorias. Aplicar o STRIDE permite antecipar riscos como acessos indevidos, vazamentos e indisponibilidade, e demonstra alinhamento com a LGPD e com os princípios da segurança da informação estudados no curso.
