@@ -1,4 +1,4 @@
-**# O que é o STRIDE**
+# O que é o STRIDE
 
 O STRIDE é uma metodologia de modelagem de ameaças (threat modeling) criada na Microsoft, no final da década de 1990, por Loren Kohnfelder e Praerit Garg. Seu objetivo é ajudar equipes de desenvolvimento a identificar, ainda na fase de projeto, o que pode dar errado em termos de segurança em um sistema, antes que ele esteja pronto e exposto a ataques reais.
 
@@ -6,7 +6,7 @@ O nome é um acrônimo formado pelas iniciais, em inglês, de seis categorias de
 
 Cada categoria do STRIDE se relaciona com uma propriedade de segurança que deveria ser garantida. Isso conecta o modelo à Tríade CIA (Confidencialidade, Integridade e Disponibilidade), além de incluir também a autenticidade, o não repúdio e a autorização.
 
-**# O significado de cada letra**
+# O significado de cada letra
 
 ## S: Spoofing (Falsificação de identidade)
 
@@ -62,10 +62,10 @@ Ocorre quando alguém obtém um nível de acesso maior do que o permitido. Um us
 - Exemplo: um usuário do plano gratuito acessar funcionalidades restritas ao plano pago, ou um usuário comum ver dados de outros usuários explorando uma falha de permissão.
 - Defesas comuns: princípio do menor privilégio, verificação de permissões no servidor (e não apenas na tela), separação de papéis e revisões de código.
 
-**# Como o STRIDE é aplicado**
+# Como o STRIDE é aplicado
 
 O STRIDE costuma ser usado junto com um diagrama de fluxo de dados (DFD), que mostra como a informação circula entre usuários, aplicação, banco de dados e serviços externos. Sobre esse diagrama, a equipe examina cada elemento e cada fluxo, aplica as seis categorias, registra as ameaças encontradas, avalia o risco de cada uma e define as medidas de proteção. Esse processo é repetido sempre que o sistema muda.
 
-**# Relevância para o C.O.G.I.T.O.**
+# Relevância para o C.O.G.I.T.O.
 
 Por lidar com dados financeiros e pessoais sensíveis, como contas bancárias vinculadas via Open Finance, lançamentos, metas e CPF, o C.O.G.I.T.O. está exposto a todas as seis categorias. Aplicar o STRIDE permite antecipar riscos como acessos indevidos, vazamentos e indisponibilidade, e demonstra alinhamento com a LGPD e com os princípios da segurança da informação estudados no curso.
