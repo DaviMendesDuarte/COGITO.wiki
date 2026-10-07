@@ -68,4 +68,4 @@ O STRIDE costuma ser usado junto com um diagrama de fluxo de dados (DFD), que mo
 
 # Relevância para o C.O.G.I.T.O.
 
-Por lidar com dados financeiros e pessoais sensíveis, como contas bancárias vinculadas via Open Finance, lançamentos, metas e CPF, o C.O.G.I.T.O. está exposto a todas as seis categorias. Aplicar o STRIDE permite antecipar riscos como acessos indevidos, vazamentos e indisponibilidade, e demonstra alinhamento com a LGPD e com os princípios da segurança da informação estudados no curso.
+Por lidar com dados financeiros e pessoais sensíveis, como contas bancárias vinculadas via Open Finance, lançamentos, metas e CPF, o COGITO está exposto a todas as seis categorias. Aplicar o STRIDE permite antecipar riscos como acessos indevidos, vazamentos e indisponibilidade, e demonstra alinhamento com a LGPD e com os princípios da segurança da informação estudados no curso.
